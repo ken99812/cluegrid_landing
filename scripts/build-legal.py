@@ -91,7 +91,7 @@ EULA = {
             'You may not copy, modify, translate, reverse engineer, decompile or disassemble the App except where the law expressly allows it; rent, lease, lend, sell, redistribute or sublicense the App; remove notices of ownership; use the App to build a competing product; or use bots, scripts or modified versions of the App.',
         ]),
         ('3. Ownership', [
-            'The App, its puzzles, clues, pictures, sounds and code are licensed, not sold. Licensor and its licensors keep all rights not expressly granted. Picture clues use Noto Emoji under the Apache License 2.0; the fonts are used under the SIL Open Font License.',
+            'The App, its puzzles, clues, pictures, sounds and code are licensed, not sold. Licensor and its licensors keep all rights not expressly granted.',
         ]),
         ('4. In-app purchases and virtual items', [
             'Coins and other virtual items are licensed for use in the App only, have no cash value and are not your property. They are governed by the Terms of Service.',

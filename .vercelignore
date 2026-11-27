@@ -1,0 +1,6 @@
+# Not part of the website: never served.
+scripts/
+README.md
+assets/fonts/OFL-*.txt
+.DS_Store
+**/.DS_Store
