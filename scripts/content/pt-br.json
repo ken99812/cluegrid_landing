@@ -1,0 +1,388 @@
+{
+ "lastmod": "2026-12-08",
+ "operator": "a equipe do ClueGrid",
+ "updated": "2 de novembro de 2026",
+ "labels": {
+  "privacy": "Política de privacidade",
+  "terms": "Termos de uso",
+  "eula": "Contrato de licença (EULA)",
+  "delete": "Excluir sua conta",
+  "privacy_short": "Privacidade",
+  "terms_short": "Termos",
+  "eula_short": "EULA",
+  "delete_short": "Excluir conta",
+  "legal_nav": "Jurídico"
+ },
+ "home": {
+  "title": "ClueGrid · Palavras cruzadas com imagens em nove idiomas",
+  "description": "ClueGrid é um jogo de palavras cruzadas diretas: a dica fica dentro do quadrado e a seta mostra o caminho. Dicas com imagens, um novo desafio diário todo dia e rankings com amigos, em nove idiomas.",
+  "og_title": "ClueGrid: palavras cruzadas com imagens em nove idiomas",
+  "og_description": "A dica fica no quadrado, a seta mostra o caminho. Um novo desafio diário todo dia.",
+  "brand_aria": "Página inicial do ClueGrid",
+  "nav_aria": "Seções",
+  "nav_how": "Como jogar",
+  "nav_features": "Recursos",
+  "nav_daily": "Desafio diário",
+  "nav_languages": "Idiomas",
+  "language_aria": "Idioma",
+  "get_app": "Baixar o app",
+  "h1_a": "A dica fica no quadrado.",
+  "h1_b": "A seta mostra o caminho.",
+  "lede": "ClueGrid é uma cruzadinha que se lê num relance: cada dica fica dentro da grade, logo antes da sua palavra. Algumas dicas são imagens. Todo dia de manhã chega um novo desafio diário, em nove idiomas.",
+  "apple_small": "Baixar na",
+  "google_small": "Disponível no",
+  "try_it": "Experimente aqui",
+  "board_aria": "Uma pequena cruzadinha ClueGrid. Escolha um quadrado branco e digite.",
+  "play_start": "Toque num quadrado branco e digite. Toque de novo para mudar a direção.",
+  "hint": "Dica",
+  "reveal": "Revelar palavra",
+  "restart": "Recomeçar",
+  "keys_aria": "Letras",
+  "how_title": "Como jogar",
+  "demo1_clue": "Sentimento\ndo coração",
+  "demo1_answer": "AMOR",
+  "step1_title": "Leia o quadrado",
+  "step1_text": "Cada dica está escrita num quadrado creme. A seta mostra para onde vai a resposta: para a direita ou para baixo.",
+  "demo2_picture": "/assets/pictures/emoji_u1f37c.png",
+  "demo2_word": "MAM___IRA",
+  "demo2_answer": "ADE",
+  "step2_title": "Dicas com imagens",
+  "step2_text": "Alguns quadrados mostram uma imagem em vez de palavras. Outros mostram uma palavra com lacuna: a resposta são as letras que faltam.",
+  "demo3_across": "Existência",
+  "demo3_down": "Dá leite\nno pasto",
+  "demo3_answer": "VI",
+  "step3_title": "Duas dicas, um quadrado",
+  "step3_text": "Um quadrado dividido ao meio traz duas dicas: a de cima vai para a direita, a de baixo vai para baixo.",
+  "features_title": "Tudo numa grade só",
+  "f1_title": "Um desafio diário",
+  "f1_text": "A mesma cruzadinha nova para todos que jogam no seu idioma, todo dia. Mantenha sua sequência.",
+  "f2_title": "Rankings",
+  "f2_text": "Hoje, nesta semana e de todos os tempos, com todo mundo ou só com seus amigos. Adicione amigos com um código curto.",
+  "f3_title": "Moedas por palavra",
+  "f3_text": "Cada palavra certa rende moedas. Use-as numa dica, numa letra ou numa palavra inteira quando travar.",
+  "f4_title": "Cruzadinhas novas sem parar",
+  "f4_text": "Centenas de cruzadinhas em cada idioma, do Fácil ao Especialista, e novas chegando todo dia.",
+  "f5_title": "Jogue offline",
+  "f5_text": "As cruzadinhas são baixadas no seu celular. Resolva no ônibus; seu progresso sincroniza quando você voltar a ficar online.",
+  "f6_title": "Achou um erro?",
+  "f6_text": "Toque em Informar um erro em qualquer cruzadinha. Cada aviso é analisado e dicas erradas são corrigidas rápido.",
+  "daily_title": "Uma semana de desafios diários",
+  "daily_note": "Como a cruzadinha do jornal, o desafio diário fica mais difícil ao longo da semana.",
+  "mon": "Seg",
+  "tue": "Ter",
+  "wed": "Qua",
+  "thu": "Qui",
+  "fri": "Sex",
+  "sat": "Sáb",
+  "sun": "Dom",
+  "easy": "Fácil",
+  "medium": "Médio",
+  "hard": "Difícil",
+  "expert": "Especialista",
+  "languages_title": "Nove idiomas, nove teclados",
+  "languages_note": "Cada idioma tem suas próprias palavras, suas próprias dicas e seu próprio teclado. O inglês britânico é separado do americano.",
+  "cta_title": "O desafio de hoje está esperando por você.",
+  "trademarks": "App Store é uma marca de serviço da Apple Inc. Google Play é uma marca comercial da Google LLC."
+ },
+ "puzzle": {
+  "solution": [
+   "VIDA",
+   "ATUM",
+   "CERA",
+   "AMOR"
+  ],
+  "across": [
+   {
+    "text": "Existência"
+   },
+   {
+    "text": "Peixe em lata"
+   },
+   {
+    "text": "Feita pelas abelhas"
+   },
+   {
+    "text": "Sentimento do coração"
+   }
+  ],
+  "down": [
+   {
+    "text": "Dá leite no pasto",
+    "picture": "/assets/pictures/emoji_u1f404.png"
+   },
+   {
+    "text": "Cada ponto de uma lista"
+   },
+   {
+    "text": "Contrário de mole"
+   },
+   {
+    "text": "Gostar muito"
+   }
+  ],
+  "keys": [
+   "QWERTYUIOP",
+   "ASDFGHJKL",
+   "ZXCVBNM"
+  ],
+  "tiles": "PALAVRASCRUZADASDICAJOGO",
+  "t": {
+   "level": "Nível",
+   "across": "Horizontais",
+   "down": "Verticais",
+   "acrossClue": "Dica horizontal: {clue}",
+   "downClue": "Dica vertical: {clue}",
+   "pictureClue": "{clue} (imagem)",
+   "cellEmpty": "Linha {row}, coluna {col}, vazio",
+   "cellFilled": "Linha {row}, coluna {col}, {letter}",
+   "start": "Toque num quadrado branco e digite. Toque de novo para mudar a direção.",
+   "solved": "Resolvido! Centenas de outras esperam por você no app.",
+   "yourTurn": "Sua vez: {clue}",
+   "delete": "Apagar"
+  }
+ },
+ "terms": {
+  "title": "Termos de Uso",
+  "intro": "Estes termos se aplicam quando você usa o ClueGrid, o jogo de palavras cruzadas para iPhone e Android, e este site. O ClueGrid é oferecido por {operator} (“nós”). Ao jogar, você aceita estes termos. Última atualização: {date}.",
+  "sections": [
+   [
+    "Quem pode jogar",
+    [
+     "Você precisa ter pelo menos 13 anos, ou mais se o seu país exigir, para usar o ClueGrid. Se você tiver menos de 18 anos, um dos pais ou responsável deve ler estes termos com você."
+    ]
+   ],
+   [
+    "Sua conta",
+    [
+     "Na primeira vez que você abre o app, criamos uma conta de convidado para você. Você pode vinculá-la ao login com Apple ou Google para manter seu progresso em vários aparelhos. Proteja seu aparelho e seu login: você é responsável pelo que acontece na sua conta.",
+     "Escolha um nome de exibição que não seja ofensivo, não se passe por outra pessoa e não contenha dados de contato pessoais. Podemos alterar ou remover nomes que violem estas regras."
+    ]
+   ],
+   [
+    "Moedas e compras",
+    [
+     "Moedas são uma moeda virtual usada somente no ClueGrid. Você as ganha jogando e assistindo a vídeos premiados, ou as compra no app. Moedas não têm valor em dinheiro, não podem ser trocadas por dinheiro nem transferidas para outro jogador.",
+     "As compras são feitas pela App Store ou pelo Google Play e seguem os termos dessas lojas, incluindo as regras de reembolso. Uma compra reembolsada pode ser removida da sua conta, junto com as moedas ou vantagens que ela concedeu.",
+     "“Remover anúncios” desativa os anúncios intersticiais entre as cruzadinhas. Os vídeos premiados opcionais, que você escolhe assistir em troca de moedas, continuam disponíveis.",
+     "Podemos alterar preços, recompensas e os itens à venda. As mudanças nunca tiram moedas que você já tem, exceto para corrigir um erro evidente ou após um reembolso."
+    ]
+   ],
+   [
+    "Anúncios",
+    [
+     "A versão gratuita do jogo mostra anúncios de nossos parceiros de publicidade. As recompensas por assistir a um vídeo só são concedidas quando nosso servidor recebe a confirmação da rede de anúncios, e há um limite diário."
+    ]
+   ],
+   [
+    "Jogo limpo",
+    [
+     "Não trapaceie, não use bots, scripts ou versões modificadas do app, não explore falhas e não interfira nos rankings, em outros jogadores ou em nossos servidores. Não tente acessar contas ou dados que não sejam seus.",
+     "Se você violar estas regras, podemos zerar pontuações ou moedas, retirar você dos rankings ou suspender ou encerrar sua conta."
+    ]
+   ],
+   [
+    "Cruzadinhas e conteúdo",
+    [
+     "As cruzadinhas, dicas, imagens, sons, o nome e o logotipo ClueGrid e o próprio app pertencem a nós ou aos nossos licenciadores. Muitas cruzadinhas e dicas são criadas com a ajuda de inteligência artificial e verificadas automaticamente; se você encontrar um erro, use “Informar um erro” no app.",
+     "Concedemos a você um direito pessoal, não exclusivo e intransferível de usar o app para sua própria diversão, conforme descrito no Contrato de Licença do Usuário Final."
+    ]
+   ],
+   [
+    "Avisos e comentários",
+    [
+     "Quando você nos envia um aviso ou comentário, você nos permite usá-lo para melhorar o ClueGrid, sem pagamento a você."
+    ]
+   ],
+   [
+    "Mudanças e disponibilidade",
+    [
+     "Seguimos melhorando o ClueGrid e podemos adicionar, alterar ou remover recursos, cruzadinhas, idiomas ou o serviço como um todo. Não nos responsabilizamos se o jogo ficar indisponível por algum tempo, por exemplo durante uma manutenção.",
+     "Podemos atualizar estes termos. Avisaremos sobre mudanças importantes no app antes que entrem em vigor; se você continuar jogando depois disso, estará aceitando os novos termos."
+    ]
+   ],
+   [
+    "Encerramento da conta",
+    [
+     "Você pode excluir sua conta a qualquer momento no app: Configurações, Conta, Excluir conta. As moedas e compras de uma conta excluída são perdidas e não podem ser restauradas.",
+     "Podemos encerrar uma conta que viole estes termos ou a lei, ou que esteja sem uso há muito tempo, com aviso prévio sempre que possível."
+    ]
+   ],
+   [
+    "Nossa responsabilidade",
+    [
+     "O ClueGrid é oferecido “no estado em que se encontra”. Na medida permitida por lei, não garantimos que o jogo esteja livre de erros ou sempre disponível, e não nos responsabilizamos por perdas indiretas. Nossa responsabilidade total perante você limita-se ao valor que você nos pagou nos 12 meses anteriores à reclamação.",
+     "Nada nestes termos limita direitos do consumidor que não possam ser limitados por contrato, nem nossa responsabilidade por morte ou lesão corporal causada por negligência, ou por fraude."
+    ]
+   ],
+   [
+    "Lei aplicável e disputas",
+    [
+     "Estes termos são regidos pelas leis do país onde o operador do ClueGrid está estabelecido, sem prejuízo da proteção das normas obrigatórias de defesa do consumidor do país onde você mora. Você pode recorrer aos tribunais do país onde mora.",
+     "Se alguma parte destes termos for considerada inválida, o restante continua em vigor."
+    ]
+   ],
+   [
+    "Contato",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "eula": {
+  "title": "Contrato de Licença do Usuário Final",
+  "intro": "Este Contrato de Licença do Usuário Final (“Contrato”) é celebrado entre você e {operator} (“Licenciante”) e abrange o app ClueGrid (o “App”) para iPhone e Android. Ao instalar ou usar o App, você concorda com ele. Última atualização: {date}.",
+  "sections": [
+   [
+    "1. Licença",
+    [
+     "O Licenciante concede a você uma licença limitada, não exclusiva, intransferível e revogável para instalar e usar o App em aparelhos que você possui ou controla, para sua diversão pessoal e não comercial. Em aparelhos Apple, isso se limita a produtos da marca Apple que você possui ou controla, conforme permitido pelas Regras de Uso dos Termos e Condições dos Serviços de Mídia da Apple, exceto que o App também pode ser usado por outras contas associadas a você pelo Compartilhamento Familiar ou por compras por volume."
+    ]
+   ],
+   [
+    "2. Restrições",
+    [
+     "Você não pode copiar, modificar, traduzir, fazer engenharia reversa, descompilar ou desmontar o App, exceto quando a lei permitir expressamente; alugar, arrendar, emprestar, vender, redistribuir ou sublicenciar o App; remover avisos de propriedade; usar o App para criar um produto concorrente; nem usar bots, scripts ou versões modificadas do App."
+    ]
+   ],
+   [
+    "3. Propriedade",
+    [
+     "O App, suas cruzadinhas, dicas, imagens, sons e código são licenciados, não vendidos. O Licenciante e seus licenciadores mantêm todos os direitos não concedidos expressamente."
+    ]
+   ],
+   [
+    "4. Compras no app e itens virtuais",
+    [
+     "Moedas e outros itens virtuais são licenciados apenas para uso no App, não têm valor em dinheiro e não são de sua propriedade. Eles são regidos pelos Termos de Uso."
+    ]
+   ],
+   [
+    "5. Atualizações e dados",
+    [
+     "O Licenciante pode oferecer atualizações, que podem ser necessárias para continuar usando o App. O App se conecta aos servidores do Licenciante para salvar o progresso, mostrar rankings e verificar compras. A forma como seus dados são tratados está descrita na Política de Privacidade."
+    ]
+   ],
+   [
+    "6. Reconhecimento",
+    [
+     "Você e o Licenciante reconhecem que este Contrato é celebrado somente entre você e o Licenciante, e não com a Apple Inc. ou a Google LLC. O Licenciante, e não a Apple ou o Google, é o único responsável pelo App e pelo seu conteúdo."
+    ]
+   ],
+   [
+    "7. Manutenção e suporte",
+    [
+     "O Licenciante é o único responsável pela manutenção e pelo suporte do App, conforme descrito neste Contrato ou exigido por lei. A Apple e o Google não têm nenhuma obrigação de prestar manutenção ou suporte ao App. Para suporte, escreva para {email}."
+    ]
+   ],
+   [
+    "8. Garantia",
+    [
+     "Na medida permitida por lei, o App é fornecido “no estado em que se encontra” e sem garantia de qualquer tipo. Se o App não cumprir alguma garantia aplicável por lei, você pode notificar a Apple, que reembolsará o preço de compra do App, se houver. Na máxima medida permitida por lei, a Apple não tem nenhuma outra obrigação de garantia em relação ao App, e quaisquer outras reclamações, perdas, responsabilidades, danos, custos ou despesas decorrentes do descumprimento de uma garantia são de responsabilidade do Licenciante, na medida em que a lei os atribua ao Licenciante."
+    ]
+   ],
+   [
+    "9. Reclamações sobre o produto",
+    [
+     "O Licenciante, e não a Apple ou o Google, é responsável por tratar quaisquer reclamações suas ou de terceiros relacionadas ao App ou à sua posse e uso do App, incluindo reclamações de responsabilidade pelo produto, reclamações de que o App não cumpre algum requisito legal ou regulatório aplicável e reclamações com base em leis de defesa do consumidor, de privacidade ou semelhantes."
+    ]
+   ],
+   [
+    "10. Reclamações de propriedade intelectual",
+    [
+     "Se um terceiro alegar que o App, ou a sua posse e uso dele, viola os direitos de propriedade intelectual desse terceiro, o Licenciante, e não a Apple ou o Google, será o único responsável pela investigação, defesa, acordo e quitação dessa reclamação."
+    ]
+   ],
+   [
+    "11. Conformidade legal",
+    [
+     "Você declara e garante que não está localizado em um país sujeito a embargo do governo dos EUA ou designado pelo governo dos EUA como país “que apoia o terrorismo”, e que não consta de nenhuma lista de partes proibidas ou restritas do governo dos EUA."
+    ]
+   ],
+   [
+    "12. Termos de terceiros",
+    [
+     "Você deve cumprir os termos de terceiros aplicáveis ao usar o App, como os da sua operadora de celular, da App Store e do Google Play."
+    ]
+   ],
+   [
+    "13. Terceiro beneficiário",
+    [
+     "Você e o Licenciante reconhecem e concordam que a Apple e as subsidiárias da Apple são terceiros beneficiários deste Contrato e que, com a sua aceitação deste Contrato, a Apple terá o direito (e será considerada como tendo aceitado o direito) de fazer valer este Contrato contra você como terceira beneficiária."
+    ]
+   ],
+   [
+    "14. Limitação de responsabilidade",
+    [
+     "Na medida permitida por lei, o Licenciante não se responsabiliza por danos indiretos, incidentais ou consequenciais decorrentes do uso ou da impossibilidade de uso do App, e sua responsabilidade total limita-se ao valor que você pagou pelo App e pelas compras no app nos 12 meses anteriores à reclamação. Os direitos obrigatórios do consumidor não são afetados."
+    ]
+   ],
+   [
+    "15. Rescisão",
+    [
+     "Este Contrato vale até ser rescindido por você ou pelo Licenciante. Ele termina automaticamente se você o violar. Você pode rescindi-lo excluindo o App e sua conta. Com a rescisão, você deve parar de usar o App."
+    ]
+   ],
+   [
+    "16. Lei aplicável",
+    [
+     "Este Contrato é regido pela mesma lei que os Termos de Uso, sem prejuízo da proteção das normas obrigatórias de defesa do consumidor do país onde você mora."
+    ]
+   ],
+   [
+    "17. Contato",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "delete": {
+  "title": "Excluir sua conta do ClueGrid",
+  "intro": "O ClueGrid Crossword é oferecido por {operator}. Você pode excluir sua conta do ClueGrid e os dados vinculados a ela a qualquer momento, no app ou por e-mail. Última atualização: {date}.",
+  "sections": [
+   [
+    "Excluir no app",
+    [
+     [
+      "Abra o ClueGrid no seu celular.",
+      "Toque no botão de configurações e depois em Conta.",
+      "Toque em Excluir conta e confirme com Excluir."
+     ],
+     "Sua conta é excluída na hora. Isso funciona para contas de convidado e para contas conectadas com Apple ou Google."
+    ]
+   ],
+   [
+    "Se você não conseguir abrir o app",
+    [
+     [
+      "Envie um e-mail de qualquer endereço para {email} com o assunto “Excluir minha conta”.",
+      "Informe seu nome de exibição e seu código de amigo, que o app mostra na tela de amigos, para que possamos encontrar sua conta. Se você entrou com Apple ou Google, pode informar o e-mail dessa conta no lugar.",
+      "Confirmaremos por e-mail e excluiremos a conta em até 30 dias, geralmente bem antes."
+     ]
+    ]
+   ],
+   [
+    "O que é excluído",
+    [
+     "Sua conta de jogador e os vínculos de login com Apple ou Google; seu nome de exibição e avatar; suas moedas e o histórico de moedas; seu nível, estrelas, sequência e conquistas; seus amigos; suas pontuações e posições nos rankings; seu progresso nas cruzadinhas; seus registros de compras e de “Remover anúncios” no nosso sistema; seu histórico de vídeos premiados; suas configurações de notificação e tokens de aparelho; e os avisos de erro que você enviou."
+    ]
+   ],
+   [
+    "O que é mantido e por quanto tempo",
+    [
+     "Os backups do nosso banco de dados são mantidos por 14 dias e depois sobrescritos, então os dados excluídos também somem deles em até 14 dias.",
+     "Mantemos um breve registro de que uma exclusão foi feita, apenas com o antigo ID de jogador: sem nome, e-mail ou outros dados de contato.",
+     "A Apple e o Google mantêm seus próprios registros das compras feitas na App Store ou no Google Play, conforme suas próprias políticas de privacidade. Nós mantemos apenas o que a lei exige.",
+     "Moedas e compras não podem ser restauradas após a exclusão. Se você voltar a jogar depois, começará com uma conta nova."
+    ]
+   ],
+   [
+    "Dúvidas",
+    [
+     "Escreva para {email}. Veja também nossa <a href=\"/privacy/pt-br\">política de privacidade</a>."
+    ]
+   ]
+  ]
+ }
+}

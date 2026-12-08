@@ -1,0 +1,388 @@
+{
+ "lastmod": "2026-12-08",
+ "operator": "l’équipe ClueGrid",
+ "updated": "2 novembre 2026",
+ "labels": {
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions d’utilisation",
+  "eula": "Contrat de licence (CLUF)",
+  "delete": "Supprimer votre compte",
+  "privacy_short": "Confidentialité",
+  "terms_short": "Conditions",
+  "eula_short": "CLUF",
+  "delete_short": "Supprimer le compte",
+  "legal_nav": "Mentions légales"
+ },
+ "home": {
+  "title": "ClueGrid · Mots fléchés illustrés en neuf langues",
+  "description": "ClueGrid est un jeu de mots fléchés : la définition est dans la case, la flèche indique le sens. Définitions en images, une nouvelle grille du jour chaque jour et des classements entre amis, en neuf langues.",
+  "og_title": "ClueGrid : mots fléchés illustrés en neuf langues",
+  "og_description": "La définition est dans la case, la flèche indique le sens. Une nouvelle grille du jour chaque jour.",
+  "brand_aria": "Accueil ClueGrid",
+  "nav_aria": "Sections",
+  "nav_how": "Comment jouer",
+  "nav_features": "Fonctionnalités",
+  "nav_daily": "Grille du jour",
+  "nav_languages": "Langues",
+  "language_aria": "Langue",
+  "get_app": "Télécharger l’app",
+  "h1_a": "La définition est dans la case.",
+  "h1_b": "La flèche indique le sens.",
+  "lede": "ClueGrid, ce sont des mots fléchés qui se lisent d’un coup d’œil : chaque définition est dans la grille, juste avant son mot. Certaines définitions sont des images. Une nouvelle grille du jour arrive chaque matin, en neuf langues.",
+  "apple_small": "Télécharger dans l’",
+  "google_small": "Disponible sur",
+  "try_it": "Essayez ici",
+  "board_aria": "Une petite grille ClueGrid. Choisissez une case blanche et tapez.",
+  "play_start": "Touchez une case blanche et tapez. Touchez-la à nouveau pour changer de sens.",
+  "hint": "Indice",
+  "reveal": "Révéler un mot",
+  "restart": "Recommencer",
+  "keys_aria": "Lettres",
+  "how_title": "Comment jouer",
+  "demo1_clue": "Contraire\nde sucré",
+  "demo1_answer": "AMER",
+  "step1_title": "Lisez la case",
+  "step1_text": "Chaque définition est écrite dans une case crème. Sa flèche indique où va la réponse : vers la droite ou vers le bas.",
+  "demo2_picture": "/assets/pictures/emoji_u1f4a1.png",
+  "demo2_word": "AMP___E",
+  "demo2_answer": "OUL",
+  "step2_title": "Définitions en images",
+  "step2_text": "Certaines cases montrent une image au lieu de mots. D’autres montrent un mot à trous : la réponse, ce sont les lettres manquantes.",
+  "demo3_across": "Tribu\nécossaise",
+  "demo3_down": "Encoche\nde ceinture",
+  "demo3_answer": "CL",
+  "step3_title": "Deux définitions, une case",
+  "step3_text": "Une case coupée en deux contient deux définitions : celle du haut va vers la droite, celle du bas vers le bas.",
+  "features_title": "Tout dans une grille",
+  "f1_title": "Une grille du jour",
+  "f1_text": "La même nouvelle grille pour tous ceux qui jouent dans votre langue, chaque jour. Gardez votre série.",
+  "f2_title": "Classements",
+  "f2_text": "Aujourd’hui, cette semaine et depuis toujours, avec tout le monde ou seulement vos amis. Ajoutez des amis avec un code court.",
+  "f3_title": "Des pièces pour chaque mot",
+  "f3_text": "Chaque mot trouvé rapporte des pièces. Dépensez-les pour un indice, une lettre ou un mot entier quand vous bloquez.",
+  "f4_title": "De nouvelles grilles sans arrêt",
+  "f4_text": "Des centaines de grilles dans chaque langue, de Facile à Expert, et de nouvelles chaque jour.",
+  "f5_title": "Jouable hors ligne",
+  "f5_text": "Les grilles se téléchargent sur votre téléphone. Jouez dans le train ; votre progression se synchronise dès que vous êtes de nouveau en ligne.",
+  "f6_title": "Une erreur ?",
+  "f6_text": "Touchez Signaler une erreur sur n’importe quelle grille. Chaque signalement est vérifié et les définitions fausses sont vite corrigées.",
+  "daily_title": "Une semaine de grilles du jour",
+  "daily_note": "Comme les mots fléchés du journal, la grille du jour devient plus difficile au fil de la semaine.",
+  "mon": "Lun",
+  "tue": "Mar",
+  "wed": "Mer",
+  "thu": "Jeu",
+  "fri": "Ven",
+  "sat": "Sam",
+  "sun": "Dim",
+  "easy": "Facile",
+  "medium": "Moyen",
+  "hard": "Difficile",
+  "expert": "Expert",
+  "languages_title": "Neuf langues, neuf claviers",
+  "languages_note": "Chaque langue a ses propres mots, ses propres définitions et son propre clavier. L’anglais britannique est séparé de l’anglais américain.",
+  "cta_title": "La grille du jour vous attend.",
+  "trademarks": "App Store est une marque de service d’Apple Inc. Google Play est une marque de Google LLC."
+ },
+ "puzzle": {
+  "solution": [
+   "CLAN",
+   "RAME",
+   "AVEU",
+   "NERF"
+  ],
+  "across": [
+   {
+    "text": "Tribu écossaise"
+   },
+   {
+    "text": "Train de métro"
+   },
+   {
+    "text": "Confession"
+   },
+   {
+    "text": "Fibre sensible"
+   }
+  ],
+  "down": [
+   {
+    "text": "Encoche de ceinture"
+   },
+   {
+    "text": "Sort du volcan",
+    "picture": "/assets/pictures/emoji_u1f30b.png"
+   },
+   {
+    "text": "Contraire de sucré"
+   },
+   {
+    "text": "Après huit"
+   }
+  ],
+  "keys": [
+   "AZERTYUIOP",
+   "QSDFGHJKLM",
+   "WXCVBN"
+  ],
+  "tiles": "MOTSFLECHESGRILLEJOURINDICE",
+  "t": {
+   "level": "Niveau",
+   "across": "Horizontal",
+   "down": "Vertical",
+   "acrossClue": "Définition horizontale : {clue}",
+   "downClue": "Définition verticale : {clue}",
+   "pictureClue": "{clue} (image)",
+   "cellEmpty": "Ligne {row}, colonne {col}, vide",
+   "cellFilled": "Ligne {row}, colonne {col}, {letter}",
+   "start": "Touchez une case blanche et tapez. Touchez-la à nouveau pour changer de sens.",
+   "solved": "Résolu ! Des centaines d’autres vous attendent dans l’app.",
+   "yourTurn": "À vous : {clue}",
+   "delete": "Effacer"
+  }
+ },
+ "terms": {
+  "title": "Conditions d’utilisation",
+  "intro": "Ces conditions s’appliquent lorsque vous utilisez ClueGrid, le jeu de mots fléchés pour iPhone et Android, ainsi que ce site. ClueGrid est fourni par {operator} (« nous »). En jouant, vous acceptez ces conditions. Dernière mise à jour : {date}.",
+  "sections": [
+   [
+    "Qui peut jouer",
+    [
+     "Vous devez avoir au moins 13 ans, ou davantage si votre pays l’exige, pour utiliser ClueGrid. Si vous avez moins de 18 ans, un parent ou un tuteur devrait lire ces conditions avec vous."
+    ]
+   ],
+   [
+    "Votre compte",
+    [
+     "À la première ouverture de l’app, nous créons pour vous un compte invité. Vous pouvez le lier à une connexion Apple ou Google pour conserver votre progression sur plusieurs appareils. Protégez votre appareil et votre connexion : vous êtes responsable de ce qui se passe sur votre compte.",
+     "Choisissez un pseudo qui n’est pas offensant, n’usurpe l’identité de personne et ne contient pas de coordonnées personnelles. Nous pouvons modifier ou supprimer les pseudos qui enfreignent ces règles."
+    ]
+   ],
+   [
+    "Pièces et achats",
+    [
+     "Les pièces sont une monnaie virtuelle utilisable uniquement dans ClueGrid. Vous les gagnez en jouant et en regardant des vidéos avec récompense, ou vous les achetez dans l’app. Les pièces n’ont aucune valeur monétaire, ne peuvent pas être échangées contre de l’argent ni transférées à un autre joueur.",
+     "Les achats se font via l’App Store ou Google Play et suivent leurs conditions, y compris leurs règles de remboursement. Un achat remboursé peut être retiré de votre compte, avec les pièces ou avantages qu’il a apportés.",
+     "« Supprimer les pubs » désactive les publicités interstitielles entre les grilles. Les vidéos avec récompense facultatives, que vous choisissez de regarder contre des pièces, restent disponibles.",
+     "Nous pouvons modifier les prix, les récompenses et les articles proposés. Ces changements ne vous retirent jamais des pièces que vous possédez déjà, sauf pour corriger une erreur manifeste ou après un remboursement."
+    ]
+   ],
+   [
+    "Publicités",
+    [
+     "La version gratuite du jeu affiche des publicités de nos partenaires publicitaires. Les récompenses pour une vidéo regardée ne sont accordées que lorsque notre serveur reçoit la confirmation du réseau publicitaire, dans la limite d’un plafond quotidien."
+    ]
+   ],
+   [
+    "Jeu loyal",
+    [
+     "Ne trichez pas, n’utilisez ni bots, ni scripts, ni versions modifiées de l’app, n’exploitez pas les bugs et ne perturbez pas les classements, les autres joueurs ou nos serveurs. N’essayez pas d’accéder à des comptes ou des données qui ne sont pas les vôtres.",
+     "Si vous enfreignez ces règles, nous pouvons réinitialiser des scores ou des pièces, vous retirer des classements, ou suspendre ou fermer votre compte."
+    ]
+   ],
+   [
+    "Grilles et contenus",
+    [
+     "Les grilles, définitions, images, sons, le nom et le logo ClueGrid ainsi que l’app elle-même nous appartiennent ou appartiennent à nos concédants de licence. De nombreuses grilles et définitions sont créées avec l’aide de l’intelligence artificielle et vérifiées automatiquement ; si vous trouvez une erreur, utilisez « Signaler une erreur » dans l’app.",
+     "Nous vous accordons un droit personnel, non exclusif et non transférable d’utiliser l’app pour votre propre divertissement, comme prévu dans le Contrat de licence utilisateur final."
+    ]
+   ],
+   [
+    "Signalements et commentaires",
+    [
+     "Lorsque vous nous envoyez un signalement ou un commentaire, vous nous autorisez à l’utiliser pour améliorer ClueGrid, sans rémunération."
+    ]
+   ],
+   [
+    "Évolutions et disponibilité",
+    [
+     "Nous continuons d’améliorer ClueGrid et pouvons ajouter, modifier ou retirer des fonctionnalités, des grilles, des langues ou le service dans son ensemble. Nous ne sommes pas responsables si le jeu est temporairement indisponible, par exemple pendant une maintenance.",
+     "Nous pouvons mettre à jour ces conditions. En cas de changement important, nous vous en informerons dans l’app avant qu’il ne s’applique ; si vous continuez à jouer ensuite, vous acceptez les nouvelles conditions."
+    ]
+   ],
+   [
+    "Fermeture de votre compte",
+    [
+     "Vous pouvez supprimer votre compte à tout moment dans l’app : Paramètres, Compte, Supprimer le compte. Les pièces et achats d’un compte supprimé sont perdus et ne peuvent pas être restaurés.",
+     "Nous pouvons fermer un compte qui enfreint ces conditions ou la loi, ou qui est inactif depuis longtemps, après vous avoir prévenu lorsque c’est possible."
+    ]
+   ],
+   [
+    "Notre responsabilité",
+    [
+     "ClueGrid est fourni « en l’état ». Dans les limites permises par la loi, nous ne garantissons pas que le jeu soit exempt d’erreurs ou toujours disponible, et nous ne sommes pas responsables des pertes indirectes. Notre responsabilité totale envers vous est limitée au montant que vous nous avez payé au cours des 12 mois précédant la réclamation.",
+     "Rien dans ces conditions ne limite les droits que vous détenez en tant que consommateur et qui ne peuvent être limités par contrat, ni notre responsabilité en cas de décès ou de dommage corporel causé par une négligence, ou en cas de fraude."
+    ]
+   ],
+   [
+    "Droit applicable et litiges",
+    [
+     "Ces conditions sont régies par le droit du pays où l’exploitant de ClueGrid est établi, sans vous priver de la protection des dispositions impératives du droit de la consommation du pays où vous résidez. Vous pouvez saisir les tribunaux du pays où vous résidez.",
+     "Si une partie de ces conditions est jugée non valable, le reste demeure en vigueur."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "eula": {
+  "title": "Contrat de licence utilisateur final",
+  "intro": "Le présent Contrat de licence utilisateur final (le « Contrat ») est conclu entre vous et {operator} (le « Concédant ») et porte sur l’app ClueGrid (l’« App ») pour iPhone et Android. En installant ou en utilisant l’App, vous l’acceptez. Dernière mise à jour : {date}.",
+  "sections": [
+   [
+    "1. Licence",
+    [
+     "Le Concédant vous accorde une licence limitée, non exclusive, non transférable et révocable pour installer et utiliser l’App sur les appareils dont vous êtes propriétaire ou que vous contrôlez, pour votre divertissement personnel et non commercial. Sur les appareils Apple, cette licence est limitée aux produits de marque Apple dont vous êtes propriétaire ou que vous contrôlez, dans les limites autorisées par les Règles d’utilisation des Conditions générales des services multimédias Apple, l’App pouvant toutefois être utilisée par d’autres comptes qui vous sont associés via le Partage familial ou les achats en volume."
+    ]
+   ],
+   [
+    "2. Restrictions",
+    [
+     "Vous ne pouvez pas copier, modifier, traduire, procéder à l’ingénierie inverse, décompiler ou désassembler l’App, sauf lorsque la loi l’autorise expressément ; louer, prêter, vendre, redistribuer ou sous-licencier l’App ; supprimer les mentions de propriété ; utiliser l’App pour créer un produit concurrent ; ni utiliser des bots, des scripts ou des versions modifiées de l’App."
+    ]
+   ],
+   [
+    "3. Propriété",
+    [
+     "L’App, ses grilles, définitions, images, sons et son code sont concédés sous licence et non vendus. Le Concédant et ses concédants conservent tous les droits qui ne sont pas expressément accordés."
+    ]
+   ],
+   [
+    "4. Achats intégrés et objets virtuels",
+    [
+     "Les pièces et autres objets virtuels sont concédés sous licence pour une utilisation dans l’App uniquement, n’ont aucune valeur monétaire et ne vous appartiennent pas. Ils sont régis par les Conditions d’utilisation."
+    ]
+   ],
+   [
+    "5. Mises à jour et données",
+    [
+     "Le Concédant peut fournir des mises à jour, qui peuvent être nécessaires pour continuer à utiliser l’App. L’App se connecte aux serveurs du Concédant pour sauvegarder la progression, afficher les classements et vérifier les achats. Le traitement de vos données est décrit dans la Politique de confidentialité."
+    ]
+   ],
+   [
+    "6. Reconnaissance",
+    [
+     "Vous et le Concédant reconnaissez que le présent Contrat est conclu uniquement entre vous et le Concédant, et non avec Apple Inc. ou Google LLC. Le Concédant, et non Apple ou Google, est seul responsable de l’App et de son contenu."
+    ]
+   ],
+   [
+    "7. Maintenance et assistance",
+    [
+     "Le Concédant est seul responsable de la maintenance et de l’assistance de l’App, comme décrit dans le présent Contrat ou exigé par la loi. Apple et Google n’ont aucune obligation de fournir une maintenance ou une assistance pour l’App. Pour obtenir de l’aide, écrivez à {email}."
+    ]
+   ],
+   [
+    "8. Garantie",
+    [
+     "Dans les limites permises par la loi, l’App est fournie « en l’état » et sans garantie d’aucune sorte. Les garanties légales de conformité et des vices cachés restent applicables. Si l’App n’est pas conforme à une garantie applicable en vertu de la loi, vous pouvez en informer Apple, qui vous remboursera le prix d’achat de l’App, le cas échéant. Dans toute la mesure permise par la loi, Apple n’a aucune autre obligation de garantie concernant l’App, et toute autre réclamation, perte, responsabilité, dommage, coût ou dépense résultant d’un défaut de conformité à une garantie relève de la responsabilité du Concédant, dans la mesure où la loi la lui attribue."
+    ]
+   ],
+   [
+    "9. Réclamations relatives au produit",
+    [
+     "Le Concédant, et non Apple ou Google, est responsable du traitement de toute réclamation de votre part ou de la part d’un tiers concernant l’App ou votre possession et votre utilisation de celle-ci, notamment les réclamations en responsabilité du fait des produits, les réclamations selon lesquelles l’App ne respecte pas une exigence légale ou réglementaire applicable, et les réclamations fondées sur la législation relative à la protection des consommateurs, à la vie privée ou similaire."
+    ]
+   ],
+   [
+    "10. Réclamations relatives à la propriété intellectuelle",
+    [
+     "Si un tiers prétend que l’App ou votre possession et votre utilisation de celle-ci portent atteinte à ses droits de propriété intellectuelle, le Concédant, et non Apple ou Google, est seul responsable de l’enquête, de la défense, du règlement et de l’extinction de cette réclamation."
+    ]
+   ],
+   [
+    "11. Conformité légale",
+    [
+     "Vous déclarez et garantissez que vous ne vous trouvez pas dans un pays soumis à un embargo du gouvernement des États-Unis ou désigné par celui-ci comme un pays « soutenant le terrorisme », et que vous ne figurez sur aucune liste de personnes interdites ou soumises à restrictions établie par le gouvernement des États-Unis."
+    ]
+   ],
+   [
+    "12. Conditions de tiers",
+    [
+     "Vous devez respecter les conditions de tiers applicables lorsque vous utilisez l’App, comme celles de votre opérateur mobile, de l’App Store et de Google Play."
+    ]
+   ],
+   [
+    "13. Tiers bénéficiaire",
+    [
+     "Vous et le Concédant reconnaissez et acceptez qu’Apple et les filiales d’Apple sont des tiers bénéficiaires du présent Contrat et que, dès votre acceptation du présent Contrat, Apple aura le droit (et sera réputée avoir accepté ce droit) de faire valoir le présent Contrat à votre encontre en tant que tiers bénéficiaire."
+    ]
+   ],
+   [
+    "14. Limitation de responsabilité",
+    [
+     "Dans les limites permises par la loi, le Concédant n’est pas responsable des dommages indirects, accessoires ou consécutifs résultant de l’utilisation ou de l’impossibilité d’utiliser l’App, et sa responsabilité totale est limitée au montant que vous avez payé pour l’App et les achats intégrés au cours des 12 mois précédant la réclamation. Les droits impératifs des consommateurs ne sont pas affectés."
+    ]
+   ],
+   [
+    "15. Résiliation",
+    [
+     "Le présent Contrat s’applique jusqu’à sa résiliation par vous ou par le Concédant. Il prend fin automatiquement si vous l’enfreignez. Vous pouvez y mettre fin en supprimant l’App et votre compte. À la résiliation, vous devez cesser d’utiliser l’App."
+    ]
+   ],
+   [
+    "16. Droit applicable",
+    [
+     "Le présent Contrat est régi par le même droit que les Conditions d’utilisation, sans vous priver de la protection des dispositions impératives du droit de la consommation du pays où vous résidez."
+    ]
+   ],
+   [
+    "17. Contact",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "delete": {
+  "title": "Supprimer votre compte ClueGrid",
+  "intro": "ClueGrid Crossword est fourni par {operator}. Vous pouvez supprimer votre compte ClueGrid et les données qui y sont liées à tout moment, dans l’app ou par e-mail. Dernière mise à jour : {date}.",
+  "sections": [
+   [
+    "Supprimer dans l’app",
+    [
+     [
+      "Ouvrez ClueGrid sur votre téléphone.",
+      "Touchez le bouton des paramètres, puis Compte.",
+      "Touchez Supprimer le compte et confirmez avec Supprimer."
+     ],
+     "Votre compte est supprimé immédiatement. Cela fonctionne pour les comptes invités et pour les comptes connectés avec Apple ou Google."
+    ]
+   ],
+   [
+    "Si vous ne pouvez pas ouvrir l’app",
+    [
+     [
+      "Écrivez à {email} depuis n’importe quelle adresse e-mail, avec pour objet « Supprimer mon compte ».",
+      "Indiquez votre pseudo et votre code ami, que l’app affiche sur l’écran des amis, pour que nous puissions retrouver votre compte. Si vous vous êtes connecté avec Apple ou Google, vous pouvez plutôt indiquer l’adresse e-mail de ce compte.",
+      "Nous confirmons par e-mail et supprimons le compte sous 30 jours, généralement bien plus tôt."
+     ]
+    ]
+   ],
+   [
+    "Ce qui est supprimé",
+    [
+     "Votre compte de joueur et ses liens de connexion Apple ou Google ; votre pseudo et votre avatar ; vos pièces et leur historique ; votre niveau, vos étoiles, votre série et vos succès ; vos amis ; vos scores et places dans les classements ; votre progression dans les grilles ; vos achats et votre option « Supprimer les pubs » dans notre système ; votre historique de vidéos avec récompense ; vos réglages de notifications et jetons d’appareil ; et les signalements d’erreur que vous avez envoyés."
+    ]
+   ],
+   [
+    "Ce qui est conservé, et combien de temps",
+    [
+     "Les sauvegardes de notre base de données sont conservées 14 jours puis écrasées : les données supprimées en disparaissent donc sous 14 jours.",
+     "Nous gardons une brève trace de la suppression, avec uniquement l’ancien identifiant de joueur : ni nom, ni e-mail, ni autre coordonnée.",
+     "Apple et Google conservent leurs propres traces des achats effectués via l’App Store ou Google Play, selon leurs propres politiques de confidentialité. Nous ne conservons que ce que la loi nous impose.",
+     "Les pièces et les achats ne peuvent pas être restaurés après la suppression. Si vous rejouez plus tard, vous repartez avec un nouveau compte."
+    ]
+   ],
+   [
+    "Questions",
+    [
+     "Écrivez à {email}. Voir aussi notre <a href=\"/privacy/fr\">politique de confidentialité</a>."
+    ]
+   ]
+  ]
+ }
+}

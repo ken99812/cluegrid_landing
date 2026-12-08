@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClueGrid · 9 言語で遊べる絵入りクロスワード</title>
+  <meta name="description" content="ClueGrid は矢印クロスワードのゲームです。カギはマスの中に、矢印が答えの向きを示します。絵のカギ、毎日届くデイリーパズル、フレンドとのランキング。9 言語に対応。">
+  <meta name="theme-color" content="#2D7BF0">
+  <meta property="og:title" content="ClueGrid：9 言語で遊べる絵入りクロスワード">
+  <meta property="og:description" content="カギはマスの中に、矢印が答えの向きを示します。毎日新しいデイリーパズル。">
+  <meta property="og:image" content="https://www.playcluegrid.app/assets/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="canonical" href="https://www.playcluegrid.app/ja">
+  <link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/">
+  <link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es">
+  <link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr">
+  <link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru">
+  <link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de">
+  <link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr">
+  <link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br">
+  <link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/Nunito-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><canvas id="tiles"></canvas></div>
+
+  <header class="bar">
+    <a class="brand" href="#top" aria-label="ClueGrid ホーム">
+      <picture><source srcset="/assets/logo.webp" type="image/webp"><img src="/assets/logo.png" alt="" width="54" height="45"></picture>
+      <span>ClueGrid</span>
+    </a>
+    <nav aria-label="セクション">
+      <a href="#how">遊び方</a>
+      <a href="#features">特長</a>
+      <a href="#daily">デイリーパズル</a>
+      <a href="#languages">言語</a>
+    </nav>
+    <div class="lang-pick">
+      <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>日本語</span></button>
+      <ul class="lang-menu" id="lang-menu" hidden>
+        <li><a href="/" hreflang="en" lang="en">English</a></li>
+        <li><a href="/es" hreflang="es" lang="es">Español</a></li>
+        <li><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></li>
+        <li><a href="/ru" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="/de" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="/fr" hreflang="fr" lang="fr">Français</a></li>
+        <li><a href="/ja" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+        <li><a href="/pt-br" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-green btn-small" href="#download">アプリを入手</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <picture class="hero-logo"><source srcset="/assets/logo.webp" type="image/webp"><img src="/assets/logo.png" alt="ClueGrid" width="360" height="299"></picture>
+        <h1 class="outlined"><span>カギはマスの中に。</span> <span>矢印が答えの向き。</span></h1>
+        <p class="lede">ClueGrid はひと目で読めるクロスワードです。すべてのカギがグリッドの中、答えのすぐ手前にあります。カギが絵になっていることも。毎朝、新しいデイリーパズルが 9 言語で届きます。</p>
+        <div class="stores" id="download">
+          <a class="store" href="https://apps.apple.com/app/id6819964219" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 .1-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+            <span><small>ダウンロードは</small>App Store</span>
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=app.playcluegrid" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7-9.5-9.7zm10.6 10.8 2.6 2.7-11 6.3 8.4-9zm0-2.2L5.8 1.9l11 6.3-2.6 2.7zm3.8 3.7-2.9-2.9 2.9-2.9 3.3 1.9c.9.6.9 1.5 0 2l-3.3 1.9z"/></svg>
+            <span><small>手に入れよう</small>Google Play</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="play-card" aria-labelledby="try-title">
+        <div class="ribbon" id="try-title">ここで試す</div>
+        <div class="board" id="board" role="grid" aria-label="小さな ClueGrid パズル。白いマスを選んで入力してください。" tabindex="0"></div>
+        <p class="play-status" id="status" role="status">白いマスをタップして、下のキーで入力。もう一度タップすると向きが変わります。</p>
+        <div class="play-actions">
+          <button type="button" class="btn btn-yellow btn-small" id="hint"><img src="/assets/pictures/emoji_u1f4a1.png" alt="" width="20" height="20">ヒント</button>
+          <button type="button" class="btn btn-blue btn-small" id="reveal">単語を表示</button>
+          <button type="button" class="btn btn-white btn-small" id="restart">最初から</button>
+        </div>
+        <div class="keys" id="keys" aria-label="文字"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="how" aria-labelledby="how-title">
+      <h2 id="how-title" class="section-title outlined">遊び方</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue">わたし<br>自身<i class="arrow-r"></i></div><div class="mini-tile">ジ</div><div class="mini-tile">ブ</div><div class="mini-tile">ン</div>
+          </div>
+          <h3>マスを読む</h3>
+          <p>カギはクリーム色のマスに書かれています。矢印が答えの入る向きを示します。右か、下です。</p>
+        </article>
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue pic"><img src="/assets/pictures/emoji_u1f4f7.png" alt="" width="34" height="34"><b>カ__</b><i class="arrow-r"></i></div><div class="mini-tile">メ</div><div class="mini-tile">ラ</div>
+          </div>
+          <h3>絵のカギ</h3>
+          <p>言葉の代わりに絵が描かれたマスもあります。穴あきの言葉が書かれたマスでは、抜けている文字が答えです。</p>
+        </article>
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue split"><span>メェと<br>鳴く</span><span>高いの<br>反対</span><i class="arrow-r top"></i><i class="arrow-d"></i></div><div class="mini-tile good">ヒ</div><div class="mini-tile good">ツ</div>
+          </div>
+          <h3>1 マスに 2 つのカギ</h3>
+          <p>2 つに分かれたマスには 2 つのカギがあります。上のカギは右へ、下のカギは下へ進みます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title" class="section-title outlined">すべてが 1 つのグリッドに</h2>
+      <div class="feature-grid">
+        <article class="feature tone-yellow">
+          <img src="/assets/pictures/emoji_u1f4c5.png" alt="" width="56" height="56">
+          <h3>デイリーパズル</h3>
+          <p>同じ言語で遊ぶ全員に、毎日同じ新しいパズル。連続記録をつなげましょう。</p>
+        </article>
+        <article class="feature tone-blue">
+          <img src="/assets/pictures/emoji_u1f3c6.png" alt="" width="56" height="56">
+          <h3>ランキング</h3>
+          <p>今日、今週、全期間。全員とも、フレンドだけとも競えます。フレンドは短いコードで追加できます。</p>
+        </article>
+        <article class="feature tone-green">
+          <img src="/assets/pictures/emoji_u1fa99.png" alt="" width="56" height="56">
+          <h3>単語ごとにコイン</h3>
+          <p>正解した単語ごとにコインがもらえます。行き詰まったら、ヒントや 1 文字、単語まるごとに使えます。</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u1f525.png" alt="" width="56" height="56">
+          <h3>新しいパズルが続々</h3>
+          <p>どの言語でも、かんたんからエキスパートまで何百ものパズル。毎日さらに増えていきます。</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u270f.png" alt="" width="56" height="56">
+          <h3>オフラインで遊べる</h3>
+          <p>パズルはスマートフォンにダウンロードされます。電車の中でも解けて、オンラインに戻ると進行状況が同期されます。</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u1f440.png" alt="" width="56" height="56">
+          <h3>間違いを見つけたら</h3>
+          <p>どのパズルでも「問題を報告」をタップしてください。報告はすべて確認し、間違ったカギはすぐに直します。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="daily" aria-labelledby="daily-title">
+      <h2 id="daily-title" class="section-title outlined">1 週間のデイリーパズル</h2>
+      <p class="center-note">新聞のクロスワードのように、デイリーパズルは週の後半ほど難しくなります。</p>
+      <ol class="week">
+        <li class="lv-easy"><b>月</b><span>かんたん</span></li>
+        <li class="lv-easy"><b>火</b><span>かんたん</span></li>
+        <li class="lv-medium"><b>水</b><span>ふつう</span></li>
+        <li class="lv-medium"><b>木</b><span>ふつう</span></li>
+        <li class="lv-hard"><b>金</b><span>むずかしい</span></li>
+        <li class="lv-hard"><b>土</b><span>むずかしい</span></li>
+        <li class="lv-expert"><b>日</b><span>エキスパート</span></li>
+      </ol>
+    </section>
+
+    <section class="languages" id="languages" aria-labelledby="lang-title">
+      <h2 id="lang-title" class="section-title outlined">9 つの言語、9 つのキーボード</h2>
+      <p class="center-note light">言語ごとに、それぞれの単語、カギ、キーボードがあります。イギリス英語とアメリカ英語も別々です。</p>
+      <ul class="lang-grid">
+        <li><span class="flag-word">COLOR</span><b>English (US)</b><span class="keyrow"><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd></span></li>
+        <li><span class="flag-word">COLOUR</span><b>English (UK)</b><span class="keyrow"><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd></span></li>
+        <li><span class="flag-word">MAÑANA</span><b>Español</b><span class="keyrow"><kbd>L</kbd><kbd class="hl">Ñ</kbd><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd></span></li>
+        <li><span class="flag-word">GÜNEŞ</span><b>Türkçe</b><span class="keyrow"><kbd class="hl">Ğ</kbd><kbd class="hl">Ü</kbd><kbd class="hl">Ş</kbd><kbd class="hl">İ</kbd><kbd class="hl">Ö</kbd><kbd class="hl">Ç</kbd></span></li>
+        <li><span class="flag-word">СЛОВО</span><b>Русский</b><span class="keyrow"><kbd>Й</kbd><kbd>Ц</kbd><kbd>У</kbd><kbd>К</kbd><kbd>Е</kbd><kbd>Н</kbd></span></li>
+        <li><span class="flag-word">GRÜN</span><b>Deutsch</b><span class="keyrow"><kbd class="hl">Z</kbd><kbd>U</kbd><kbd>I</kbd><kbd>O</kbd><kbd>P</kbd><kbd class="hl">Ü</kbd></span></li>
+        <li><span class="flag-word">BONJOUR</span><b>Français</b><span class="keyrow"><kbd class="hl">A</kbd><kbd class="hl">Z</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd></span></li>
+        <li><span class="flag-word">コトバ</span><b>日本語</b><span class="keyrow"><kbd>ア</kbd><kbd>カ</kbd><kbd>サ</kbd><kbd>タ</kbd><kbd>ナ</kbd><kbd>ハ</kbd></span></li>
+        <li><span class="flag-word">SAUDADE</span><b>Português (Brasil)</b><span class="keyrow"><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd></span></li>
+      </ul>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title" class="outlined">今日のパズルが待っています。</h2>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6819964219" rel="noopener"><span><small>ダウンロードは</small>App Store</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=app.playcluegrid" rel="noopener"><span><small>手に入れよう</small>Google Play</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><a href="/privacy/ja">プライバシーポリシー</a> · <a href="/terms/ja">利用規約</a> · <a href="/eula/ja">使用許諾契約（EULA）</a> · <a href="/delete-account/ja">アカウントの削除</a> · <a href="mailto:privacy@playcluegrid.app">privacy@playcluegrid.app</a></p>
+    <p class="fine">© <span id="year">2026</span> ClueGrid. App Store は Apple Inc. のサービスマークです。Google Play は Google LLC の商標です。</p>
+  </footer>
+
+  <script id="puzzle-data" type="application/json">{"locale": "ja", "solution": ["ヒツジ", "クラブ", "イイン"], "across": [{"text": "メェと鳴く動物", "picture": "/assets/pictures/emoji_u1f411.png"}, {"text": "放課後の部活動"}, {"text": "委員会のメンバー"}], "down": [{"text": "高いの反対"}, {"text": "苦しい、しんどい"}, {"text": "わたし自身"}], "keys": ["アイウカキクサシ", "ジタチツナヒフブ", "マミヤユラリワン"], "tiles": "クロスワードパズルコトバヒント", "t": {"level": "レベル", "across": "ヨコ", "down": "タテ", "acrossClue": "ヨコのカギ：{clue}", "downClue": "タテのカギ：{clue}", "pictureClue": "{clue}（絵）", "cellEmpty": "{row} 行 {col} 列、空白", "cellFilled": "{row} 行 {col} 列、{letter}", "start": "白いマスをタップして、下のキーで入力。もう一度タップすると向きが変わります。", "solved": "正解！アプリでは何百ものパズルが待っています。", "yourTurn": "あなたの番です：{clue}", "delete": "削除"}}</script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

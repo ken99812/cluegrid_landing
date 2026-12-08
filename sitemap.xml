@@ -3,97 +3,562 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.playcluegrid.app/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/es</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/tr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/ru</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/de</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/fr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/ja</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/pt-br</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/privacy</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/privacy/es</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/privacy/tr</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/privacy/ru</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/privacy/de</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/privacy/fr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/privacy/ja</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/privacy/pt-br</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/privacy/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/privacy/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/privacy/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/privacy/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/privacy/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/privacy/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/privacy/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/privacy"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/terms</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/es</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/tr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/ru</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/de</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/fr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/ja</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/terms/pt-br</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/terms/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/terms/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/terms/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/terms/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/terms/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/terms/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/terms/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/terms"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/eula</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/es</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/tr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/ru</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/de</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/fr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/ja</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/eula/pt-br</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/eula"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/eula/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/eula/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/eula/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/eula/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/eula/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/eula/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/eula/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/eula"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/delete-account</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/delete-account/es</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/delete-account/tr</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
   </url>
   <url>
     <loc>https://www.playcluegrid.app/delete-account/ru</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/delete-account/de</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/delete-account/fr</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/delete-account/ja</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://www.playcluegrid.app/delete-account/pt-br</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.playcluegrid.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.playcluegrid.app/delete-account/es"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.playcluegrid.app/delete-account/tr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.playcluegrid.app/delete-account/ru"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.playcluegrid.app/delete-account/de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.playcluegrid.app/delete-account/fr"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.playcluegrid.app/delete-account/ja"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.playcluegrid.app/delete-account/pt-br"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.playcluegrid.app/delete-account"/>
   </url>
 </urlset>

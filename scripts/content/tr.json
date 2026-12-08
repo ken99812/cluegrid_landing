@@ -1,0 +1,388 @@
+{
+ "lastmod": "2026-12-08",
+ "operator": "ClueGrid ekibi",
+ "updated": "2 Kasım 2026",
+ "labels": {
+  "privacy": "Gizlilik politikası",
+  "terms": "Hizmet koşulları",
+  "eula": "Lisans sözleşmesi (EULA)",
+  "delete": "Hesabını sil",
+  "privacy_short": "Gizlilik",
+  "terms_short": "Koşullar",
+  "eula_short": "EULA",
+  "delete_short": "Hesabı sil",
+  "legal_nav": "Yasal"
+ },
+ "home": {
+  "title": "ClueGrid · Dokuz dilde resimli bulmacalar",
+  "description": "ClueGrid bir çengel bulmaca oyunu: ipucu karenin içinde, ok yolu gösterir. Resimli ipuçları, her gün yeni bir günlük bulmaca ve arkadaşlarla sıralamalar, dokuz dilde.",
+  "og_title": "ClueGrid: dokuz dilde resimli bulmacalar",
+  "og_description": "İpucu karenin içinde, ok yolu gösterir. Her gün yeni bir günlük bulmaca.",
+  "brand_aria": "ClueGrid ana sayfa",
+  "nav_aria": "Bölümler",
+  "nav_how": "Nasıl oynanır",
+  "nav_features": "Özellikler",
+  "nav_daily": "Günlük bulmaca",
+  "nav_languages": "Diller",
+  "language_aria": "Dil",
+  "get_app": "Uygulamayı indir",
+  "h1_a": "İpucu karenin içinde.",
+  "h1_b": "Ok yolu gösterir.",
+  "lede": "ClueGrid bir bakışta okunan bir bulmaca: her ipucu ızgaranın içinde, kelimesinin hemen önünde durur. Bazı ipuçları resimdir. Her sabah dokuz dilde yeni bir günlük bulmaca gelir.",
+  "apple_small": "Şuradan indirin",
+  "google_small": "Şuradan alın",
+  "try_it": "Burada dene",
+  "board_aria": "Küçük bir ClueGrid bulmacası. Beyaz bir kare seç ve yaz.",
+  "play_start": "Beyaz bir kareye dokun ve yaz. Yön değiştirmek için tekrar dokun.",
+  "hint": "İpucu",
+  "reveal": "Kelime aç",
+  "restart": "Baştan başla",
+  "keys_aria": "Harfler",
+  "how_title": "Nasıl oynanır",
+  "demo1_clue": "Kesik,\nbere",
+  "demo1_answer": "YARA",
+  "step1_title": "Kareyi oku",
+  "step1_text": "Her ipucu krem renkli bir karede yazar. Oku, cevabın nereye gideceğini gösterir: sağa ya da aşağı.",
+  "demo2_picture": "/assets/pictures/emoji_u1f37c.png",
+  "demo2_word": "BİB___N",
+  "demo2_answer": "ERO",
+  "step2_title": "Resimli ipuçları",
+  "step2_text": "Bazı kareler kelime yerine resim gösterir. Bazıları da boşluklu bir kelime gösterir: cevap eksik harflerdir.",
+  "demo3_across": "Sevginin\nsimgesi",
+  "demo3_down": "Büyük\ntaş",
+  "demo3_answer": "KA",
+  "step3_title": "İki ipucu, bir kare",
+  "step3_text": "İkiye bölünmüş bir karede iki ipucu vardır: üstteki sağa, alttaki aşağı gider.",
+  "features_title": "Her şey tek ızgarada",
+  "f1_title": "Günlük bulmaca",
+  "f1_text": "Senin dilinde oynayan herkes için her gün aynı yeni bulmaca. Serini sürdür.",
+  "f2_title": "Sıralamalar",
+  "f2_text": "Bugün, bu hafta ve tüm zamanlar; herkesle ya da yalnızca arkadaşlarınla. Arkadaşlarını kısa bir kodla ekle.",
+  "f3_title": "Her kelimeye jeton",
+  "f3_text": "Doğru bildiğin her kelime jeton kazandırır. Takıldığında onları bir ipucuna, bir harfe ya da bütün bir kelimeye harca.",
+  "f4_title": "Sürekli yeni bulmacalar",
+  "f4_text": "Her dilde Kolay'dan Uzman'a yüzlerce bulmaca, her gün yenileri geliyor.",
+  "f5_title": "Çevrimdışı oynanır",
+  "f5_text": "Bulmacalar telefonuna iner. Trende çöz; ilerlemen tekrar internete bağlandığında eşitlenir.",
+  "f6_title": "Bir hata mı gördün?",
+  "f6_text": "Herhangi bir bulmacada Hata bildir'e dokun. Her bildirim incelenir ve yanlış ipuçları hızla düzeltilir.",
+  "daily_title": "Bir haftalık günlük bulmacalar",
+  "daily_note": "Gazete bulmacası gibi, günlük bulmaca da hafta ilerledikçe zorlaşır.",
+  "mon": "Pzt",
+  "tue": "Sal",
+  "wed": "Çar",
+  "thu": "Per",
+  "fri": "Cum",
+  "sat": "Cmt",
+  "sun": "Paz",
+  "easy": "Kolay",
+  "medium": "Orta",
+  "hard": "Zor",
+  "expert": "Uzman",
+  "languages_title": "Dokuz dil, dokuz klavye",
+  "languages_note": "Her dilin kendi kelimeleri, kendi ipuçları ve kendi klavyesi var. İngiliz İngilizcesi Amerikan İngilizcesinden ayrı tutulur.",
+  "cta_title": "Bugünün bulmacası seni bekliyor.",
+  "trademarks": "App Store, Apple Inc.'in hizmet markasıdır. Google Play, Google LLC'nin ticari markasıdır."
+ },
+ "puzzle": {
+  "solution": [
+   "KALP",
+   "ADİL",
+   "YARA",
+   "AYAK"
+  ],
+  "across": [
+   {
+    "text": "Sevginin simgesi"
+   },
+   {
+    "text": "Hakkaniyetli"
+   },
+   {
+    "text": "Kesik, bere"
+   },
+   {
+    "text": "Bacağın ucu",
+    "picture": "/assets/pictures/emoji_u1f9b6.png"
+   }
+  ],
+  "down": [
+   {
+    "text": "Büyük taş"
+   },
+   {
+    "text": "Seçimde yarışan"
+   },
+   {
+    "text": "Türk parası"
+   },
+   {
+    "text": "Pikapta çalar"
+   }
+  ],
+  "keys": [
+   "QWERTYUIOPĞÜ",
+   "ASDFGHJKLŞİ",
+   "ZXCVBNMÖÇ"
+  ],
+  "tiles": "BULMACAKELİMEGÜNLÜKİPUCU",
+  "t": {
+   "level": "Seviye",
+   "across": "Soldan sağa",
+   "down": "Yukarıdan aşağı",
+   "acrossClue": "Soldan sağa ipucu: {clue}",
+   "downClue": "Yukarıdan aşağı ipucu: {clue}",
+   "pictureClue": "{clue} (resim)",
+   "cellEmpty": "Satır {row}, sütun {col}, boş",
+   "cellFilled": "Satır {row}, sütun {col}, {letter}",
+   "start": "Beyaz bir kareye dokun ve yaz. Yön değiştirmek için tekrar dokun.",
+   "solved": "Çözdün! Uygulamada yüzlercesi seni bekliyor.",
+   "yourTurn": "Sıra sende: {clue}",
+   "delete": "Sil"
+  }
+ },
+ "terms": {
+  "title": "Hizmet Koşulları",
+  "intro": "Bu koşullar, iPhone ve Android için bulmaca oyunu ClueGrid'i ve bu web sitesini kullandığında geçerlidir. ClueGrid, {operator} tarafından sunulur (“biz”). Oynayarak bu koşulları kabul etmiş olursun. Son güncelleme: {date}.",
+  "sections": [
+   [
+    "Kimler oynayabilir",
+    [
+     "ClueGrid'i kullanmak için en az 13 yaşında, ülken daha büyük bir yaş şartı koyuyorsa o yaşta olmalısın. 18 yaşından küçüksen bu koşulları bir ebeveyn ya da vasiyle birlikte okumalısın."
+    ]
+   ],
+   [
+    "Hesabın",
+    [
+     "Uygulamayı ilk açtığında senin için bir misafir hesabı oluştururuz. İlerlemeni cihazlar arasında korumak için bunu Apple ya da Google girişine bağlayabilirsin. Cihazını ve girişini güvende tut: hesabında olanlardan sen sorumlusun.",
+     "Saldırgan olmayan, kimseyi taklit etmeyen ve kişisel iletişim bilgisi içermeyen bir görünen ad seç. Bu kurallara uymayan adları değiştirebilir ya da kaldırabiliriz."
+    ]
+   ],
+   [
+    "Jetonlar ve satın almalar",
+    [
+     "Jetonlar yalnızca ClueGrid içinde kullanılan sanal bir para birimidir. Onları oynayarak ve ödüllü videolar izleyerek kazanır ya da uygulamadan satın alırsın. Jetonların nakit değeri yoktur, paraya çevrilemez ve başka bir oyuncuya aktarılamaz.",
+     "Satın almalar App Store ya da Google Play üzerinden yapılır ve iade kuralları dahil onların koşullarına tabidir. İade edilen bir satın alma, sağladığı jetonlar ya da avantajlarla birlikte hesabından kaldırılabilir.",
+     "“Reklamları kaldır”, bulmacalar arasındaki geçiş reklamlarını kapatır. Jeton karşılığında izlemeyi seçtiğin isteğe bağlı ödüllü videolar kullanılabilir kalır.",
+     "Fiyatları, ödülleri ve satıştaki ürünleri değiştirebiliriz. Değişiklikler, açık bir hatayı düzeltmek ya da bir iadeden sonrası dışında, sahip olduğun jetonları asla elinden almaz."
+    ]
+   ],
+   [
+    "Reklamlar",
+    [
+     "Oyunun ücretsiz sürümü reklam ortaklarımızın reklamlarını gösterir. Bir video izleme ödülü yalnızca sunucumuz reklam ağından onay aldığında verilir ve günlük bir sınır vardır."
+    ]
+   ],
+   [
+    "Adil oyun",
+    [
+     "Hile yapma; botlar, betikler ya da uygulamanın değiştirilmiş sürümlerini kullanma; hatalardan yararlanma; sıralamalara, diğer oyunculara ya da sunucularımıza müdahale etme. Sana ait olmayan hesaplara ya da verilere erişmeye çalışma.",
+     "Bu kuralları çiğnersen puanları ya da jetonları sıfırlayabilir, seni sıralamalardan çıkarabilir veya hesabını askıya alabilir ya da kapatabiliriz."
+    ]
+   ],
+   [
+    "Bulmacalar ve içerik",
+    [
+     "Bulmacalar, ipuçları, resimler, sesler, ClueGrid adı ve logosu ile uygulamanın kendisi bize ya da lisans verenlerimize aittir. Birçok bulmaca ve ipucu yapay zekâ yardımıyla oluşturulur ve otomatik olarak kontrol edilir; bir hata bulursan lütfen uygulamada “Hata bildir”i kullan.",
+     "Son Kullanıcı Lisans Sözleşmesi'nde belirtildiği gibi, uygulamayı kendi eğlencen için kullanman için sana kişisel, münhasır olmayan, devredilemez bir hak veririz."
+    ]
+   ],
+   [
+    "Bildirimler ve geri bildirim",
+    [
+     "Bize bir bildirim ya da geri bildirim gönderdiğinde, ClueGrid'i geliştirmek için onu sana ödeme yapmadan kullanmamıza izin vermiş olursun."
+    ]
+   ],
+   [
+    "Değişiklikler ve erişilebilirlik",
+    [
+     "ClueGrid'i geliştirmeye devam ediyoruz; özellikler, bulmacalar, diller ya da hizmetin tamamı ekleyebilir, değiştirebilir veya kaldırabiliriz. Oyunun bir süre, örneğin bakım sırasında, kullanılamamasından sorumlu değiliz.",
+     "Bu koşulları güncelleyebiliriz. Önemli değişiklikleri yürürlüğe girmeden önce uygulamada sana bildiririz; sonrasında oynamaya devam edersen yeni koşulları kabul etmiş olursun."
+    ]
+   ],
+   [
+    "Hesabının kapatılması",
+    [
+     "Hesabını istediğin zaman uygulamadan silebilirsin: Ayarlar, Hesap, Hesabı sil. Silinen bir hesaptaki jetonlar ve satın almalar kaybolur ve geri getirilemez.",
+     "Bu koşulları ya da yasayı çiğneyen veya uzun süredir kullanılmayan bir hesabı, mümkünse önceden haber vererek kapatabiliriz."
+    ]
+   ],
+   [
+    "Sorumluluğumuz",
+    [
+     "ClueGrid “olduğu gibi” sunulur. Yasanın izin verdiği ölçüde oyunun hatasız ya da her zaman erişilebilir olduğunu garanti etmeyiz ve dolaylı ya da sonuç olarak doğan kayıplardan sorumlu değiliz. Sana karşı toplam sorumluluğumuz, talepten önceki 12 ayda bize ödediğin tutarla sınırlıdır.",
+     "Bu koşullardaki hiçbir şey, sözleşmeyle sınırlanamayan tüketici haklarını ya da ihmalden kaynaklanan ölüm veya yaralanma ya da dolandırıcılık için sorumluluğumuzu sınırlamaz."
+    ]
+   ],
+   [
+    "Uygulanacak hukuk ve uyuşmazlıklar",
+    [
+     "Bu koşullar, ClueGrid'i sunanın kurulu olduğu ülkenin yasalarına tabidir; yaşadığın ülkenin zorunlu tüketici yasalarının sağladığı koruma saklıdır. Yaşadığın ülkenin mahkemelerinde dava açabilirsin.",
+     "Bu koşulların herhangi bir bölümü geçersiz sayılırsa geri kalanı yürürlükte kalır."
+    ]
+   ],
+   [
+    "İletişim",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "eula": {
+  "title": "Son Kullanıcı Lisans Sözleşmesi",
+  "intro": "Bu Son Kullanıcı Lisans Sözleşmesi (“Sözleşme”) sen ile {operator} (“Lisans Veren”) arasındadır ve iPhone ile Android için ClueGrid uygulamasını (“Uygulama”) kapsar. Uygulamayı yükleyerek ya da kullanarak bunu kabul etmiş olursun. Son güncelleme: {date}.",
+  "sections": [
+   [
+    "1. Lisans",
+    [
+     "Lisans Veren sana, Uygulamayı sahip olduğun ya da kontrol ettiğin cihazlara kişisel ve ticari olmayan eğlencen için yükleyip kullanman için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir. Apple cihazlarında bu, Apple Medya Hizmetleri Hükümler ve Koşulları'ndaki Kullanım Kuralları'nın izin verdiği şekilde sahip olduğun ya da kontrol ettiğin Apple markalı ürünlerle sınırlıdır; ancak Uygulama, Aile Paylaşımı ya da toplu satın alma yoluyla seninle ilişkili diğer hesaplar tarafından da kullanılabilir."
+    ]
+   ],
+   [
+    "2. Kısıtlamalar",
+    [
+     "Yasanın açıkça izin verdiği durumlar dışında Uygulamayı kopyalayamaz, değiştiremez, çeviremez, tersine mühendislik uygulayamaz, kaynak koda dönüştüremez ya da parçalarına ayıramazsın; Uygulamayı kiralayamaz, ödünç veremez, satamaz, yeniden dağıtamaz ya da alt lisanslayamazsın; mülkiyet bildirimlerini kaldıramazsın; Uygulamayı rakip bir ürün geliştirmek için kullanamazsın; botlar, betikler ya da Uygulamanın değiştirilmiş sürümlerini kullanamazsın."
+    ]
+   ],
+   [
+    "3. Mülkiyet",
+    [
+     "Uygulama, bulmacaları, ipuçları, resimleri, sesleri ve kodu satılmaz, lisanslanır. Lisans Veren ve lisans verenleri, açıkça verilmeyen tüm hakları saklı tutar."
+    ]
+   ],
+   [
+    "4. Uygulama içi satın almalar ve sanal öğeler",
+    [
+     "Jetonlar ve diğer sanal öğeler yalnızca Uygulama içinde kullanılmak üzere lisanslanır, nakit değeri yoktur ve senin mülkün değildir. Hizmet Koşulları'na tabidir."
+    ]
+   ],
+   [
+    "5. Güncellemeler ve veriler",
+    [
+     "Lisans Veren, Uygulamayı kullanmaya devam etmek için gerekli olabilecek güncellemeler sunabilir. Uygulama ilerlemeyi kaydetmek, sıralamaları göstermek ve satın almaları doğrulamak için Lisans Veren'in sunucularına bağlanır. Verilerinin nasıl işlendiği Gizlilik Politikası'nda açıklanmıştır."
+    ]
+   ],
+   [
+    "6. Kabul",
+    [
+     "Sen ve Lisans Veren, bu Sözleşmenin Apple Inc. ya da Google LLC ile değil, yalnızca sen ile Lisans Veren arasında yapıldığını kabul edersiniz. Uygulamadan ve içeriğinden Apple ya da Google değil, yalnızca Lisans Veren sorumludur."
+    ]
+   ],
+   [
+    "7. Bakım ve destek",
+    [
+     "Uygulamanın bu Sözleşmede açıklanan ya da yasanın gerektirdiği bakım ve desteğinden yalnızca Lisans Veren sorumludur. Apple ve Google'ın Uygulama için bakım ya da destek sağlama yükümlülüğü hiçbir şekilde yoktur. Destek için {email} adresine yaz."
+    ]
+   ],
+   [
+    "8. Garanti",
+    [
+     "Yasanın izin verdiği ölçüde Uygulama “olduğu gibi” ve hiçbir türde garanti olmadan sunulur. Uygulama yasa gereği geçerli bir garantiye uymazsa Apple'a bildirebilirsin; Apple, varsa Uygulamanın satın alma bedelini sana iade eder. Yasanın izin verdiği azami ölçüde Apple'ın Uygulamaya ilişkin başka hiçbir garanti yükümlülüğü yoktur ve bir garantiye uyulmamasından kaynaklanan diğer her türlü talep, kayıp, yükümlülük, zarar, maliyet ya da masraf, yasanın Lisans Veren'e yüklediği ölçüde Lisans Veren'in sorumluluğundadır."
+    ]
+   ],
+   [
+    "9. Ürün talepleri",
+    [
+     "Uygulamayla ya da senin Uygulamaya sahip olman ve onu kullanmanla ilgili, ürün sorumluluğu talepleri, Uygulamanın geçerli bir yasal ya da düzenleyici gerekliliğe uymadığı yönündeki talepler ve tüketici koruma, gizlilik ya da benzeri yasalardan doğan talepler dahil, senin ya da üçüncü bir tarafın her türlü talebini ele almaktan Apple ya da Google değil, Lisans Veren sorumludur."
+    ]
+   ],
+   [
+    "10. Fikri mülkiyet talepleri",
+    [
+     "Üçüncü bir taraf, Uygulamanın ya da senin ona sahip olman ve onu kullanmanın kendi fikri mülkiyet haklarını ihlal ettiğini iddia ederse, bu talebin araştırılması, savunulması, uzlaşılması ve sonuçlandırılmasından Apple ya da Google değil, yalnızca Lisans Veren sorumludur."
+    ]
+   ],
+   [
+    "11. Yasalara uyum",
+    [
+     "ABD Hükümeti ambargosuna tabi olan ya da ABD Hükümeti tarafından “terörü destekleyen” ülke olarak belirlenmiş bir ülkede bulunmadığını ve ABD Hükümeti'nin yasaklı ya da kısıtlı taraflar listelerinin hiçbirinde yer almadığını beyan ve taahhüt edersin."
+    ]
+   ],
+   [
+    "12. Üçüncü taraf koşulları",
+    [
+     "Uygulamayı kullanırken mobil operatörünün, App Store'un ve Google Play'in koşulları gibi geçerli üçüncü taraf koşullarına uymalısın."
+    ]
+   ],
+   [
+    "13. Üçüncü taraf lehtar",
+    [
+     "Sen ve Lisans Veren, Apple'ın ve Apple'ın bağlı şirketlerinin bu Sözleşmenin üçüncü taraf lehtarları olduğunu ve bu Sözleşmeyi kabul etmenle birlikte Apple'ın bu Sözleşmeyi üçüncü taraf lehtar olarak sana karşı uygulama hakkına sahip olacağını (ve bu hakkı kabul etmiş sayılacağını) kabul edersiniz."
+    ]
+   ],
+   [
+    "14. Sorumluluğun sınırlandırılması",
+    [
+     "Yasanın izin verdiği ölçüde Lisans Veren, Uygulamanın kullanılmasından ya da kullanılamamasından doğan dolaylı, arızi ya da sonuç olarak doğan zararlardan sorumlu değildir ve toplam sorumluluğu, talepten önceki 12 ayda Uygulama ve uygulama içi satın almalar için ödediğin tutarla sınırlıdır. Zorunlu tüketici hakları saklıdır."
+    ]
+   ],
+   [
+    "15. Fesih",
+    [
+     "Bu Sözleşme, sen ya da Lisans Veren sona erdirene kadar geçerlidir. Sözleşmeyi çiğnersen kendiliğinden sona erer. Uygulamayı ve hesabını silerek sona erdirebilirsin. Fesih halinde Uygulamayı kullanmayı bırakmalısın."
+    ]
+   ],
+   [
+    "16. Uygulanacak hukuk",
+    [
+     "Bu Sözleşme, Hizmet Koşulları ile aynı hukuka tabidir; yaşadığın ülkenin zorunlu tüketici yasalarının sağladığı koruma saklıdır."
+    ]
+   ],
+   [
+    "17. İletişim",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "delete": {
+  "title": "ClueGrid hesabını sil",
+  "intro": "ClueGrid Crossword, {operator} tarafından sunulur. ClueGrid hesabını ve ona bağlı verileri istediğin zaman uygulamadan ya da e-postayla silebilirsin. Son güncelleme: {date}.",
+  "sections": [
+   [
+    "Uygulamadan sil",
+    [
+     [
+      "Telefonunda ClueGrid’i aç.",
+      "Ayarlar düğmesine, ardından Hesap’a dokun.",
+      "Hesabı sil’e dokun ve Sil ile onayla."
+     ],
+     "Hesabın hemen silinir. Misafir hesaplarda ve Apple ya da Google ile giriş yapılmış hesaplarda çalışır."
+    ]
+   ],
+   [
+    "Uygulamayı açamıyorsan",
+    [
+     [
+      "Herhangi bir e-posta adresinden {email} adresine “Hesabımı sil” konusuyla yaz.",
+      "Hesabını bulabilmemiz için görünen adını ve uygulamanın arkadaşlar ekranında gösterdiği Arkadaş kodunu ekle. Apple ya da Google ile giriş yaptıysan o hesabın e-posta adresini de verebilirsin.",
+      "E-postayla onaylar ve hesabı 30 gün içinde, genellikle çok daha önce sileriz."
+     ]
+    ]
+   ],
+   [
+    "Neler silinir",
+    [
+     "Oyuncu hesabın ve Apple ya da Google giriş bağlantıları; görünen adın ve avatarın; jetonların ve jeton geçmişin; seviyen, yıldızların, serin ve başarımların; arkadaşların; puanların ve sıralamalardaki yerlerin; bulmaca ilerlemen; sistemimizdeki satın alma ve “reklamları kaldır” kayıtların; ödüllü reklam geçmişin; bildirim ayarların ve cihaz jetonların; ve gönderdiğin hata bildirimleri."
+    ]
+   ],
+   [
+    "Neler saklanır, ne kadar süre",
+    [
+     "Veritabanı yedeklerimiz 14 gün saklanır ve sonra üzerine yazılır; silinen veriler 14 gün içinde yedeklerden de kalkar.",
+     "Silme işleminin yapıldığına dair yalnızca eski oyuncu kimliğini içeren kısa bir kayıt tutarız: ad, e-posta ya da başka iletişim bilgisi yoktur.",
+     "Apple ve Google, App Store veya Google Play üzerinden yaptığın satın almaların kayıtlarını kendi gizlilik politikalarına göre saklar. Biz yalnızca yasanın gerektirdiğini saklarız.",
+     "Silmeden sonra jetonlar ve satın almalar geri getirilemez. Daha sonra tekrar oynarsan yeni bir hesapla başlarsın."
+    ]
+   ],
+   [
+    "Sorular",
+    [
+     "{email} adresine yaz. <a href=\"/privacy/tr\">Gizlilik politikamıza</a> da bakabilirsin."
+    ]
+   ]
+  ]
+ }
+}

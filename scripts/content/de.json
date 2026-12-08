@@ -1,0 +1,388 @@
+{
+ "lastmod": "2026-12-08",
+ "operator": "das ClueGrid-Team",
+ "updated": "2. November 2026",
+ "labels": {
+  "privacy": "Datenschutzerklärung",
+  "terms": "Nutzungsbedingungen",
+  "eula": "Lizenzvereinbarung (EULA)",
+  "delete": "Konto löschen",
+  "privacy_short": "Datenschutz",
+  "terms_short": "Bedingungen",
+  "eula_short": "EULA",
+  "delete_short": "Konto löschen",
+  "legal_nav": "Rechtliches"
+ },
+ "home": {
+  "title": "ClueGrid · Bilderrätsel in neun Sprachen",
+  "description": "ClueGrid ist ein Schwedenrätsel: Der Hinweis steht im Feld, der Pfeil zeigt die Richtung. Bilderhinweise, jeden Tag ein neues Tagesrätsel und Ranglisten mit Freunden, in neun Sprachen.",
+  "og_title": "ClueGrid: Bilderrätsel in neun Sprachen",
+  "og_description": "Der Hinweis steht im Feld, der Pfeil zeigt die Richtung. Jeden Tag ein neues Tagesrätsel.",
+  "brand_aria": "ClueGrid Startseite",
+  "nav_aria": "Abschnitte",
+  "nav_how": "So geht’s",
+  "nav_features": "Funktionen",
+  "nav_daily": "Tagesrätsel",
+  "nav_languages": "Sprachen",
+  "language_aria": "Sprache",
+  "get_app": "App laden",
+  "h1_a": "Der Hinweis steht im Feld.",
+  "h1_b": "Der Pfeil zeigt die Richtung.",
+  "lede": "ClueGrid ist ein Kreuzworträtsel, das man auf einen Blick liest: Jeder Hinweis steht im Gitter, direkt vor seinem Wort. Manche Hinweise sind Bilder. Jeden Morgen erscheint ein neues Tagesrätsel, in neun Sprachen.",
+  "apple_small": "Laden im",
+  "google_small": "Jetzt bei",
+  "try_it": "Hier ausprobieren",
+  "board_aria": "Ein kleines ClueGrid-Rätsel. Wähle ein weißes Feld und tippe.",
+  "play_start": "Tippe auf ein weißes Feld und schreib los. Tippe noch einmal, um die Richtung zu wechseln.",
+  "hint": "Hinweis",
+  "reveal": "Wort aufdecken",
+  "restart": "Neu starten",
+  "keys_aria": "Buchstaben",
+  "how_title": "So geht’s",
+  "demo1_clue": "Unser\nPlanet",
+  "demo1_answer": "ERDE",
+  "step1_title": "Lies das Feld",
+  "step1_text": "Jeder Hinweis steht in einem cremefarbenen Feld. Sein Pfeil zeigt, wohin die Antwort gehört: nach rechts oder nach unten.",
+  "demo2_picture": "/assets/pictures/emoji_u1f4a1.png",
+  "demo2_word": "GLÜH___NE",
+  "demo2_answer": "BIR",
+  "step2_title": "Bilderhinweise",
+  "step2_text": "Manche Felder zeigen ein Bild statt Worten. Andere zeigen ein Wort mit Lücke: Die Antwort sind die fehlenden Buchstaben.",
+  "demo3_across": "Stille,\nFrieden",
+  "demo3_down": "Richter-\ntracht",
+  "demo3_answer": "RU",
+  "step3_title": "Zwei Hinweise, ein Feld",
+  "step3_text": "Ein geteiltes Feld enthält zwei Hinweise: Der obere gilt nach rechts, der untere nach unten.",
+  "features_title": "Alles in einem Gitter",
+  "f1_title": "Ein Tagesrätsel",
+  "f1_text": "Jeden Tag dasselbe neue Rätsel für alle, die in deiner Sprache spielen. Halte deine Serie am Leben.",
+  "f2_title": "Ranglisten",
+  "f2_text": "Heute, diese Woche und aller Zeiten, mit allen oder nur mit deinen Freunden. Freunde fügst du mit einem kurzen Code hinzu.",
+  "f3_title": "Münzen für jedes Wort",
+  "f3_text": "Jedes richtige Wort bringt Münzen. Gib sie für einen Hinweis, einen Buchstaben oder ein ganzes Wort aus, wenn du feststeckst.",
+  "f4_title": "Ständig neue Rätsel",
+  "f4_text": "Hunderte Rätsel in jeder Sprache, von Leicht bis Experte, und jeden Tag kommen neue dazu.",
+  "f5_title": "Spielt offline",
+  "f5_text": "Die Rätsel werden auf dein Handy geladen. Löse sie im Zug; dein Fortschritt wird synchronisiert, sobald du wieder online bist.",
+  "f6_title": "Fehler entdeckt?",
+  "f6_text": "Tippe in jedem Rätsel auf Fehler melden. Jede Meldung wird geprüft, und falsche Hinweise werden schnell korrigiert.",
+  "daily_title": "Eine Woche Tagesrätsel",
+  "daily_note": "Wie das Kreuzworträtsel in der Zeitung wird das Tagesrätsel im Laufe der Woche schwieriger.",
+  "mon": "Mo",
+  "tue": "Di",
+  "wed": "Mi",
+  "thu": "Do",
+  "fri": "Fr",
+  "sat": "Sa",
+  "sun": "So",
+  "easy": "Leicht",
+  "medium": "Mittel",
+  "hard": "Schwer",
+  "expert": "Experte",
+  "languages_title": "Neun Sprachen, neun Tastaturen",
+  "languages_note": "Jede Sprache hat ihre eigenen Wörter, ihre eigenen Hinweise und ihre eigene Tastatur. Britisches Englisch ist vom amerikanischen getrennt.",
+  "cta_title": "Das heutige Rätsel wartet schon.",
+  "trademarks": "App Store ist eine Dienstleistungsmarke von Apple Inc. Google Play ist eine Marke von Google LLC."
+ },
+ "puzzle": {
+  "solution": [
+   "RUHE",
+   "OFEN",
+   "BERG",
+   "ERDE"
+  ],
+  "across": [
+   {
+    "text": "Stille, Frieden"
+   },
+   {
+    "text": "Backt das Brot"
+   },
+   {
+    "text": "Hat einen Gipfel",
+    "picture": "/assets/pictures/emoji_u26f0.png"
+   },
+   {
+    "text": "Unser Planet"
+   }
+  ],
+  "down": [
+   {
+    "text": "Richtertracht"
+   },
+   {
+    "text": "Rand des Flusses"
+   },
+   {
+    "text": "Kochstelle"
+   },
+   {
+    "text": "Gegenteil von Weite"
+   }
+  ],
+  "keys": [
+   "QWERTZUIOPÜ",
+   "ASDFGHJKLÖÄ",
+   "YXCVBNM"
+  ],
+  "tiles": "RÄTSELWORTGITTERTAGHINWEIS",
+  "t": {
+   "level": "Level",
+   "across": "Waagerecht",
+   "down": "Senkrecht",
+   "acrossClue": "Hinweis waagerecht: {clue}",
+   "downClue": "Hinweis senkrecht: {clue}",
+   "pictureClue": "{clue} (Bild)",
+   "cellEmpty": "Zeile {row}, Spalte {col}, leer",
+   "cellFilled": "Zeile {row}, Spalte {col}, {letter}",
+   "start": "Tippe auf ein weißes Feld und schreib los. Tippe noch einmal, um die Richtung zu wechseln.",
+   "solved": "Gelöst! In der App warten Hunderte weitere.",
+   "yourTurn": "Du bist dran: {clue}",
+   "delete": "Löschen"
+  }
+ },
+ "terms": {
+  "title": "Nutzungsbedingungen",
+  "intro": "Diese Bedingungen gelten, wenn du ClueGrid, das Kreuzworträtselspiel für iPhone und Android, und diese Website nutzt. ClueGrid wird von {operator} („wir“, „uns“) angeboten. Mit dem Spielen akzeptierst du diese Bedingungen. Zuletzt aktualisiert: {date}.",
+  "sections": [
+   [
+    "Wer spielen darf",
+    [
+     "Um ClueGrid zu nutzen, musst du mindestens 13 Jahre alt sein, oder älter, wenn dein Land es verlangt. Wenn du unter 18 bist, sollte ein Elternteil oder Erziehungsberechtigter diese Bedingungen mit dir lesen."
+    ]
+   ],
+   [
+    "Dein Konto",
+    [
+     "Wenn du die App zum ersten Mal öffnest, legen wir ein Gastkonto für dich an. Du kannst es mit der Anmeldung über Apple oder Google verknüpfen, um deinen Fortschritt auf mehreren Geräten zu behalten. Schütze dein Gerät und deine Anmeldung: Du bist für alles verantwortlich, was in deinem Konto geschieht.",
+     "Wähle einen Anzeigenamen, der nicht beleidigend ist, niemanden nachahmt und keine persönlichen Kontaktdaten enthält. Namen, die gegen diese Regeln verstoßen, können wir ändern oder entfernen."
+    ]
+   ],
+   [
+    "Münzen und Käufe",
+    [
+     "Münzen sind eine virtuelle Währung, die nur in ClueGrid gilt. Du verdienst sie durch Spielen und durch Videos mit Belohnung oder kaufst sie in der App. Münzen haben keinen Geldwert, können nicht in Geld umgetauscht und nicht an andere Spieler übertragen werden.",
+     "Käufe erfolgen über den App Store oder Google Play und unterliegen deren Bedingungen, einschließlich ihrer Erstattungsregeln. Ein erstatteter Kauf kann samt den dadurch erhaltenen Münzen oder Vorteilen aus deinem Konto entfernt werden.",
+     "„Werbung entfernen“ schaltet die Zwischenwerbung zwischen den Rätseln ab. Freiwillige Videos mit Belohnung, die du für Münzen ansiehst, bleiben verfügbar.",
+     "Wir können Preise, Belohnungen und das Angebot ändern. Änderungen nehmen dir nie Münzen weg, die du bereits hast, außer um einen offensichtlichen Fehler zu korrigieren oder nach einer Erstattung."
+    ]
+   ],
+   [
+    "Werbung",
+    [
+     "Die kostenlose Version des Spiels zeigt Werbung unserer Werbepartner. Belohnungen für ein angesehenes Video gibt es nur, wenn unser Server die Bestätigung des Werbenetzwerks erhält, und es gilt ein Tageslimit."
+    ]
+   ],
+   [
+    "Fair Play",
+    [
+     "Schummle nicht, nutze keine Bots, Skripte oder veränderten Versionen der App, nutze keine Fehler aus und störe weder Ranglisten noch andere Spieler oder unsere Server. Versuche nicht, auf Konten oder Daten zuzugreifen, die dir nicht gehören.",
+     "Wenn du gegen diese Regeln verstößt, können wir Punkte oder Münzen zurücksetzen, dich aus Ranglisten entfernen oder dein Konto sperren oder schließen."
+    ]
+   ],
+   [
+    "Rätsel und Inhalte",
+    [
+     "Rätsel, Hinweise, Bilder, Töne, der Name und das Logo von ClueGrid sowie die App selbst gehören uns oder unseren Lizenzgebern. Viele Rätsel und Hinweise entstehen mithilfe künstlicher Intelligenz und werden automatisch geprüft; wenn du einen Fehler findest, nutze bitte „Fehler melden“ in der App.",
+     "Wir räumen dir ein persönliches, nicht ausschließliches und nicht übertragbares Recht ein, die App zu deiner eigenen Unterhaltung zu nutzen, wie in der Endbenutzer-Lizenzvereinbarung beschrieben."
+    ]
+   ],
+   [
+    "Meldungen und Feedback",
+    [
+     "Wenn du uns eine Meldung oder Feedback schickst, erlaubst du uns, es ohne Vergütung zur Verbesserung von ClueGrid zu verwenden."
+    ]
+   ],
+   [
+    "Änderungen und Verfügbarkeit",
+    [
+     "Wir verbessern ClueGrid laufend und können Funktionen, Rätsel, Sprachen oder den Dienst als Ganzes hinzufügen, ändern oder entfernen. Wir haften nicht, wenn das Spiel zeitweise nicht verfügbar ist, etwa während Wartungsarbeiten.",
+     "Wir können diese Bedingungen aktualisieren. Über wichtige Änderungen informieren wir dich in der App, bevor sie gelten; wenn du danach weiterspielst, akzeptierst du die neuen Bedingungen."
+    ]
+   ],
+   [
+    "Beendigung deines Kontos",
+    [
+     "Du kannst dein Konto jederzeit in der App löschen: Einstellungen, Konto, Konto löschen. Münzen und Käufe eines gelöschten Kontos gehen verloren und können nicht wiederhergestellt werden.",
+     "Wir können ein Konto schließen, das gegen diese Bedingungen oder das Gesetz verstößt oder lange nicht genutzt wurde, nach vorheriger Mitteilung, wo das möglich ist."
+    ]
+   ],
+   [
+    "Unsere Haftung",
+    [
+     "ClueGrid wird „wie besehen“ bereitgestellt. Soweit gesetzlich zulässig, garantieren wir nicht, dass das Spiel fehlerfrei oder stets verfügbar ist, und haften nicht für mittelbare Schäden oder Folgeschäden. Unsere Gesamthaftung dir gegenüber ist auf den Betrag begrenzt, den du uns in den 12 Monaten vor dem Anspruch gezahlt hast.",
+     "Nichts in diesen Bedingungen schränkt Verbraucherrechte ein, die vertraglich nicht eingeschränkt werden können, oder unsere Haftung für Vorsatz, grobe Fahrlässigkeit, Schäden an Leben, Körper oder Gesundheit oder Betrug."
+    ]
+   ],
+   [
+    "Anwendbares Recht und Streitigkeiten",
+    [
+     "Für diese Bedingungen gilt das Recht des Landes, in dem der Anbieter von ClueGrid niedergelassen ist, ohne dass dir der Schutz zwingender Verbraucherschutzvorschriften deines Wohnsitzlandes entzogen wird. Du kannst Ansprüche vor den Gerichten deines Wohnsitzlandes geltend machen.",
+     "Sollte ein Teil dieser Bedingungen unwirksam sein, bleibt der Rest wirksam."
+    ]
+   ],
+   [
+    "Kontakt",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "eula": {
+  "title": "Endbenutzer-Lizenzvereinbarung",
+  "intro": "Diese Endbenutzer-Lizenzvereinbarung („Vereinbarung“) wird zwischen dir und {operator} („Lizenzgeber“) geschlossen und gilt für die App ClueGrid (die „App“) für iPhone und Android. Mit der Installation oder Nutzung der App stimmst du ihr zu. Zuletzt aktualisiert: {date}.",
+  "sections": [
+   [
+    "1. Lizenz",
+    [
+     "Der Lizenzgeber gewährt dir eine beschränkte, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz, die App auf Geräten, die du besitzt oder kontrollierst, zu deiner persönlichen, nicht kommerziellen Unterhaltung zu installieren und zu nutzen. Auf Apple-Geräten ist dies auf Produkte der Marke Apple beschränkt, die du besitzt oder kontrollierst, soweit es die Nutzungsregeln der Bedingungen für Apple-Medienservices erlauben; die App darf jedoch auch von anderen mit dir verbundenen Konten über die Familienfreigabe oder Volumenkäufe genutzt werden."
+    ]
+   ],
+   [
+    "2. Einschränkungen",
+    [
+     "Du darfst die App nicht kopieren, verändern, übersetzen, zurückentwickeln, dekompilieren oder disassemblieren, außer soweit das Gesetz es ausdrücklich erlaubt; die App nicht vermieten, verleasen, verleihen, verkaufen, weiterverbreiten oder unterlizenzieren; keine Eigentumshinweise entfernen; die App nicht zur Entwicklung eines Konkurrenzprodukts nutzen; und keine Bots, Skripte oder veränderten Versionen der App verwenden."
+    ]
+   ],
+   [
+    "3. Eigentum",
+    [
+     "Die App, ihre Rätsel, Hinweise, Bilder, Töne und ihr Code werden lizenziert, nicht verkauft. Der Lizenzgeber und seine Lizenzgeber behalten alle Rechte, die nicht ausdrücklich eingeräumt werden."
+    ]
+   ],
+   [
+    "4. In-App-Käufe und virtuelle Gegenstände",
+    [
+     "Münzen und andere virtuelle Gegenstände werden nur zur Nutzung in der App lizenziert, haben keinen Geldwert und sind nicht dein Eigentum. Für sie gelten die Nutzungsbedingungen."
+    ]
+   ],
+   [
+    "5. Updates und Daten",
+    [
+     "Der Lizenzgeber kann Updates bereitstellen, die für die weitere Nutzung der App erforderlich sein können. Die App verbindet sich mit den Servern des Lizenzgebers, um den Fortschritt zu speichern, Ranglisten anzuzeigen und Käufe zu prüfen. Wie deine Daten verarbeitet werden, steht in der Datenschutzerklärung."
+    ]
+   ],
+   [
+    "6. Anerkennung",
+    [
+     "Du und der Lizenzgeber erkennen an, dass diese Vereinbarung nur zwischen dir und dem Lizenzgeber geschlossen wird und nicht mit Apple Inc. oder Google LLC. Allein der Lizenzgeber, nicht Apple oder Google, ist für die App und ihre Inhalte verantwortlich."
+    ]
+   ],
+   [
+    "7. Wartung und Support",
+    [
+     "Allein der Lizenzgeber ist für Wartung und Support der App verantwortlich, wie in dieser Vereinbarung beschrieben oder gesetzlich vorgeschrieben. Apple und Google sind in keiner Weise verpflichtet, Wartung oder Support für die App zu leisten. Für Support schreib an {email}."
+    ]
+   ],
+   [
+    "8. Gewährleistung",
+    [
+     "Soweit gesetzlich zulässig, wird die App „wie besehen“ und ohne Gewährleistung jeglicher Art bereitgestellt. Gesetzliche Gewährleistungsrechte bleiben unberührt. Entspricht die App einer gesetzlich geltenden Gewährleistung nicht, kannst du Apple benachrichtigen, und Apple erstattet dir gegebenenfalls den Kaufpreis der App. Im gesetzlich größtmöglichen Umfang hat Apple keine weitere Gewährleistungspflicht in Bezug auf die App, und alle anderen Ansprüche, Verluste, Verbindlichkeiten, Schäden, Kosten oder Aufwendungen, die auf die Nichterfüllung einer Gewährleistung zurückgehen, liegen in der Verantwortung des Lizenzgebers, soweit das Gesetz sie ihm auferlegt."
+    ]
+   ],
+   [
+    "9. Produktbezogene Ansprüche",
+    [
+     "Der Lizenzgeber, nicht Apple oder Google, ist dafür verantwortlich, Ansprüche von dir oder Dritten im Zusammenhang mit der App oder deinem Besitz und deiner Nutzung der App zu bearbeiten, einschließlich Produkthaftungsansprüchen, Ansprüchen, dass die App geltende rechtliche oder behördliche Anforderungen nicht erfüllt, und Ansprüchen aus Verbraucherschutz-, Datenschutz- oder ähnlichen Gesetzen."
+    ]
+   ],
+   [
+    "10. Ansprüche wegen geistigen Eigentums",
+    [
+     "Behauptet ein Dritter, dass die App oder dein Besitz und deine Nutzung der App seine Rechte an geistigem Eigentum verletzen, ist allein der Lizenzgeber, nicht Apple oder Google, für die Untersuchung, Abwehr, Beilegung und Erledigung dieses Anspruchs verantwortlich."
+    ]
+   ],
+   [
+    "11. Einhaltung von Gesetzen",
+    [
+     "Du sicherst zu, dass du dich nicht in einem Land befindest, das einem Embargo der US-Regierung unterliegt oder von der US-Regierung als „den Terrorismus unterstützendes“ Land eingestuft wurde, und dass du auf keiner Liste verbotener oder eingeschränkter Parteien der US-Regierung stehst."
+    ]
+   ],
+   [
+    "12. Bedingungen Dritter",
+    [
+     "Bei der Nutzung der App musst du die geltenden Bedingungen Dritter einhalten, etwa die deines Mobilfunkanbieters, des App Store und von Google Play."
+    ]
+   ],
+   [
+    "13. Drittbegünstigte",
+    [
+     "Du und der Lizenzgeber erkennen an und stimmen zu, dass Apple und die Tochtergesellschaften von Apple Drittbegünstigte dieser Vereinbarung sind und dass Apple mit deiner Annahme dieser Vereinbarung das Recht hat (und als dieses Recht annehmend gilt), diese Vereinbarung dir gegenüber als Drittbegünstigter durchzusetzen."
+    ]
+   ],
+   [
+    "14. Haftungsbeschränkung",
+    [
+     "Soweit gesetzlich zulässig, haftet der Lizenzgeber nicht für mittelbare, zufällige oder Folgeschäden aus der Nutzung oder Nichtnutzbarkeit der App, und seine Gesamthaftung ist auf den Betrag begrenzt, den du in den 12 Monaten vor dem Anspruch für die App und In-App-Käufe gezahlt hast. Zwingende Verbraucherrechte sowie die Haftung für Vorsatz, grobe Fahrlässigkeit und Schäden an Leben, Körper oder Gesundheit bleiben unberührt."
+    ]
+   ],
+   [
+    "15. Beendigung",
+    [
+     "Diese Vereinbarung gilt, bis du oder der Lizenzgeber sie beenden. Sie endet automatisch, wenn du gegen sie verstößt. Du kannst sie beenden, indem du die App und dein Konto löschst. Nach der Beendigung musst du die Nutzung der App einstellen."
+    ]
+   ],
+   [
+    "16. Anwendbares Recht",
+    [
+     "Für diese Vereinbarung gilt dasselbe Recht wie für die Nutzungsbedingungen, ohne dass dir der Schutz zwingender Verbraucherschutzvorschriften deines Wohnsitzlandes entzogen wird."
+    ]
+   ],
+   [
+    "17. Kontakt",
+    [
+     "{operator}, {email}"
+    ]
+   ]
+  ]
+ },
+ "delete": {
+  "title": "Dein ClueGrid-Konto löschen",
+  "intro": "ClueGrid Crossword wird von {operator} angeboten. Du kannst dein ClueGrid-Konto und die damit verbundenen Daten jederzeit löschen, in der App oder per E-Mail. Zuletzt aktualisiert: {date}.",
+  "sections": [
+   [
+    "In der App löschen",
+    [
+     [
+      "Öffne ClueGrid auf deinem Handy.",
+      "Tippe auf die Einstellungen-Schaltfläche und dann auf Konto.",
+      "Tippe auf Konto löschen und bestätige mit Löschen."
+     ],
+     "Dein Konto wird sofort gelöscht. Das funktioniert für Gastkonten und für Konten mit Apple- oder Google-Anmeldung."
+    ]
+   ],
+   [
+    "Wenn du die App nicht öffnen kannst",
+    [
+     [
+      "Schreib von einer beliebigen E-Mail-Adresse an {email}, Betreff „Mein Konto löschen“.",
+      "Gib deinen Anzeigenamen und deinen Freundescode an, den die App auf dem Freunde-Bildschirm zeigt, damit wir dein Konto finden. Wenn du dich mit Apple oder Google angemeldet hast, kannst du stattdessen die E-Mail-Adresse dieses Kontos angeben.",
+      "Wir bestätigen per E-Mail und löschen das Konto innerhalb von 30 Tagen, meist viel früher."
+     ]
+    ]
+   ],
+   [
+    "Was gelöscht wird",
+    [
+     "Dein Spielerkonto und seine Verknüpfungen mit Apple oder Google; dein Anzeigename und Avatar; deine Münzen und dein Münzverlauf; dein Level, deine Sterne, deine Serie und deine Erfolge; deine Freunde; deine Punkte und Ranglistenplätze; dein Rätselfortschritt; deine Kauf- und „Werbung entfernen“-Einträge in unserem System; dein Verlauf von Videos mit Belohnung; deine Benachrichtigungseinstellungen und Geräte-Tokens; und die Fehlermeldungen, die du gesendet hast."
+    ]
+   ],
+   [
+    "Was aufbewahrt wird und wie lange",
+    [
+     "Unsere Datenbank-Sicherungen werden 14 Tage aufbewahrt und dann überschrieben, sodass gelöschte Daten innerhalb von 14 Tagen auch daraus verschwinden.",
+     "Wir behalten einen kurzen Eintrag, dass eine Löschung durchgeführt wurde, nur mit der alten Spieler-ID: ohne Namen, E-Mail-Adresse oder andere Kontaktdaten.",
+     "Apple und Google bewahren eigene Aufzeichnungen über Käufe im App Store oder bei Google Play nach ihren eigenen Datenschutzrichtlinien auf. Wir bewahren nur auf, was das Gesetz verlangt.",
+     "Münzen und Käufe können nach der Löschung nicht wiederhergestellt werden. Wenn du später wieder spielst, beginnst du mit einem neuen Konto."
+    ]
+   ],
+   [
+    "Fragen",
+    [
+     "Schreib an {email}. Siehe auch unsere <a href=\"/privacy/de\">Datenschutzerklärung</a>."
+    ]
+   ]
+  ]
+ }
+}

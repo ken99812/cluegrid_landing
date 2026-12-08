@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#2D7BF0">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{og_description}}">
+  <meta property="og:image" content="https://www.playcluegrid.app/assets/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{og_locale}}">
+  <link rel="canonical" href="{{canonical}}">
+{{alternates}}
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/Nunito-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><canvas id="tiles"></canvas></div>
+
+  <header class="bar">
+    <a class="brand" href="#top" aria-label="{{brand_aria}}">
+      <picture><source srcset="/assets/logo.webp" type="image/webp"><img src="/assets/logo.png" alt="" width="54" height="45"></picture>
+      <span>ClueGrid</span>
+    </a>
+    <nav aria-label="{{nav_aria}}">
+      <a href="#how">{{nav_how}}</a>
+      <a href="#features">{{nav_features}}</a>
+      <a href="#daily">{{nav_daily}}</a>
+      <a href="#languages">{{nav_languages}}</a>
+    </nav>
+    <div class="lang-pick">
+      <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="{{language_aria}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>{{language_short}}</span></button>
+      <ul class="lang-menu" id="lang-menu" hidden>
+{{language_menu}}
+      </ul>
+    </div>
+    <a class="btn btn-green btn-small" href="#download">{{get_app}}</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <picture class="hero-logo"><source srcset="/assets/logo.webp" type="image/webp"><img src="/assets/logo.png" alt="ClueGrid" width="360" height="299"></picture>
+        <h1 class="outlined"><span>{{h1_a}}</span> <span>{{h1_b}}</span></h1>
+        <p class="lede">{{lede}}</p>
+        <div class="stores" id="download">
+          <a class="store" href="https://apps.apple.com/app/id6819964219" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 .1-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+            <span><small>{{apple_small}}</small>App Store</span>
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=app.playcluegrid" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7-9.5-9.7zm10.6 10.8 2.6 2.7-11 6.3 8.4-9zm0-2.2L5.8 1.9l11 6.3-2.6 2.7zm3.8 3.7-2.9-2.9 2.9-2.9 3.3 1.9c.9.6.9 1.5 0 2l-3.3 1.9z"/></svg>
+            <span><small>{{google_small}}</small>Google Play</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="play-card" aria-labelledby="try-title">
+        <div class="ribbon" id="try-title">{{try_it}}</div>
+        <div class="board" id="board" role="grid" aria-label="{{board_aria}}" tabindex="0"></div>
+        <p class="play-status" id="status" role="status">{{play_start}}</p>
+        <div class="play-actions">
+          <button type="button" class="btn btn-yellow btn-small" id="hint"><img src="/assets/pictures/emoji_u1f4a1.png" alt="" width="20" height="20">{{hint}}</button>
+          <button type="button" class="btn btn-blue btn-small" id="reveal">{{reveal}}</button>
+          <button type="button" class="btn btn-white btn-small" id="restart">{{restart}}</button>
+        </div>
+        <div class="keys" id="keys" aria-label="{{keys_aria}}"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="how" aria-labelledby="how-title">
+      <h2 id="how-title" class="section-title outlined">{{how_title}}</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue">{{demo1_clue}}<i class="arrow-r"></i></div>{{demo1_tiles}}
+          </div>
+          <h3>{{step1_title}}</h3>
+          <p>{{step1_text}}</p>
+        </article>
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue pic"><img src="{{demo2_picture}}" alt="" width="34" height="34"><b>{{demo2_word}}</b><i class="arrow-r"></i></div>{{demo2_tiles}}
+          </div>
+          <h3>{{step2_title}}</h3>
+          <p>{{step2_text}}</p>
+        </article>
+        <article class="step">
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-clue split"><span>{{demo3_across}}</span><span>{{demo3_down}}</span><i class="arrow-r top"></i><i class="arrow-d"></i></div>{{demo3_tiles}}
+          </div>
+          <h3>{{step3_title}}</h3>
+          <p>{{step3_text}}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title" class="section-title outlined">{{features_title}}</h2>
+      <div class="feature-grid">
+        <article class="feature tone-yellow">
+          <img src="/assets/pictures/emoji_u1f4c5.png" alt="" width="56" height="56">
+          <h3>{{f1_title}}</h3>
+          <p>{{f1_text}}</p>
+        </article>
+        <article class="feature tone-blue">
+          <img src="/assets/pictures/emoji_u1f3c6.png" alt="" width="56" height="56">
+          <h3>{{f2_title}}</h3>
+          <p>{{f2_text}}</p>
+        </article>
+        <article class="feature tone-green">
+          <img src="/assets/pictures/emoji_u1fa99.png" alt="" width="56" height="56">
+          <h3>{{f3_title}}</h3>
+          <p>{{f3_text}}</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u1f525.png" alt="" width="56" height="56">
+          <h3>{{f4_title}}</h3>
+          <p>{{f4_text}}</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u270f.png" alt="" width="56" height="56">
+          <h3>{{f5_title}}</h3>
+          <p>{{f5_text}}</p>
+        </article>
+        <article class="feature tone-cream">
+          <img src="/assets/pictures/emoji_u1f440.png" alt="" width="56" height="56">
+          <h3>{{f6_title}}</h3>
+          <p>{{f6_text}}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="daily" aria-labelledby="daily-title">
+      <h2 id="daily-title" class="section-title outlined">{{daily_title}}</h2>
+      <p class="center-note">{{daily_note}}</p>
+      <ol class="week">
+        <li class="lv-easy"><b>{{mon}}</b><span>{{easy}}</span></li>
+        <li class="lv-easy"><b>{{tue}}</b><span>{{easy}}</span></li>
+        <li class="lv-medium"><b>{{wed}}</b><span>{{medium}}</span></li>
+        <li class="lv-medium"><b>{{thu}}</b><span>{{medium}}</span></li>
+        <li class="lv-hard"><b>{{fri}}</b><span>{{hard}}</span></li>
+        <li class="lv-hard"><b>{{sat}}</b><span>{{hard}}</span></li>
+        <li class="lv-expert"><b>{{sun}}</b><span>{{expert}}</span></li>
+      </ol>
+    </section>
+
+    <section class="languages" id="languages" aria-labelledby="lang-title">
+      <h2 id="lang-title" class="section-title outlined">{{languages_title}}</h2>
+      <p class="center-note light">{{languages_note}}</p>
+      <ul class="lang-grid">
+{{language_cards}}
+      </ul>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title" class="outlined">{{cta_title}}</h2>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/app/id6819964219" rel="noopener"><span><small>{{apple_small}}</small>App Store</span></a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=app.playcluegrid" rel="noopener"><span><small>{{google_small}}</small>Google Play</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><a href="{{privacy_href}}">{{foot_privacy}}</a> · <a href="{{terms_href}}">{{foot_terms}}</a> · <a href="{{eula_href}}">{{foot_eula}}</a> · <a href="{{delete_href}}">{{foot_delete}}</a> · <a href="mailto:privacy@playcluegrid.app">privacy@playcluegrid.app</a></p>
+    <p class="fine">© <span id="year">2026</span> ClueGrid. {{trademarks}}</p>
+  </footer>
+
+  <script id="puzzle-data" type="application/json">{{puzzle_json}}</script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

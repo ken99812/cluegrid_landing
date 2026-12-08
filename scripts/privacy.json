@@ -270,5 +270,277 @@
     ]
    ]
   ]
+ },
+ "de": {
+  "title": "Datenschutzerklärung",
+  "intro": "Diese Erklärung beschreibt, welche Daten ClueGrid beim Spielen erhebt, wozu und welche Wahlmöglichkeiten du hast. ClueGrid wird von {controller} angeboten, verantwortlich für deine Daten. Zuletzt aktualisiert: {date}.",
+  "sections": [
+   [
+    "Welche Daten wir erheben",
+    [
+     "Konto: eine zufällige Spieler-ID, die beim ersten Öffnen der App erstellt wird. Wenn du dich mit Apple oder Google anmeldest, erhalten wir von dort eine Konto-ID und, sofern du zustimmst, deine E-Mail-Adresse und deinen Namen. Du kannst außerdem einen Anzeigenamen festlegen und einen Avatar wählen.",
+     "Spieldaten: die Rätsel, die du spielst und löst, deine Zeiten, Punkte, Münzen, Serien, Erfolge, Ranglistenplätze und die Freunde, die du mit einem Freundescode hinzufügst.",
+     "Einstellungen: deine Sprache, Zeitzone und Erinnerungseinstellungen sowie ein Geräte-Token, wenn du Benachrichtigungen erlaubst.",
+     "Käufe: Wenn du Münzen kaufst oder Werbung entfernst, bestätigen uns der App Store oder Google Play den Kauf. Deine Karten- oder Bankdaten sehen wir nie.",
+     "Meldungen: Wenn du „Fehler melden“ verwendest, das Rätsel, den Hinweis und die Nachricht, die du schreibst.",
+     "Technische Daten: deine IP-Adresse und App-Version in unseren Server-Protokollen sowie Absturz- und Nutzungsdaten, die uns helfen, Probleme zu beheben."
+    ]
+   ],
+   [
+    "Wofür wir sie verwenden",
+    [
+     "Um das Spiel zu betreiben: deinen Fortschritt geräteübergreifend speichern, Ranglisten und Freunde anzeigen, Münzen und Belohnungen gutschreiben und die gewünschten Erinnerungen senden.",
+     "Um Käufe und Werbung mit Belohnung zu prüfen und Betrug und Missbrauch zu verhindern.",
+     "Um Fehler in Rätseln und in der App zu beheben und das Spiel zu verbessern.",
+     "Wir verkaufen deine personenbezogenen Daten nicht."
+    ]
+   ],
+   [
+    "Dienste, die wir nutzen",
+    [
+     "Amazon Web Services (Server und Speicher in der Europäischen Union), Apple und Google (Anmeldung, Käufe und Benachrichtigungen über Firebase), Google AdMob (Werbung, die die Werbe-ID deines Geräts nutzen kann; das kannst du in den Einstellungen deines Telefons einschränken) und OpenAI (Schreiben und Prüfen von Rätselhinweisen; der Text einer Fehlermeldung wird dorthin gesendet, nicht aber dein Name oder deine E-Mail-Adresse). Wir können außerdem Dienste für Absturzberichte und Analysen nutzen, die pseudonyme technische Daten erhalten."
+    ]
+   ],
+   [
+    "Was andere Spieler sehen",
+    [
+     "Deinen Anzeigenamen, Avatar, dein Level und deine Punkte in Ranglisten sowie für Freunde, die du hinzufügst."
+    ]
+   ],
+   [
+    "Wie lange wir sie speichern",
+    [
+     "Solange dein Konto besteht. Wenn du dein Konto in der App löschst (Einstellungen, Konto, Konto löschen), löschen wir deine Daten sofort, außer Aufzeichnungen, die wir gesetzlich aufbewahren müssen, etwa Kaufbelege."
+    ]
+   ],
+   [
+    "Deine Rechte",
+    [
+     "Du kannst deine Daten einsehen, berichtigen, exportieren oder löschen lassen, bestimmten Verwendungen widersprechen und dich bei deiner Datenschutzbehörde beschweren. Um diese Rechte auszuüben, schreib an {email}."
+    ]
+   ],
+   [
+    "Kinder",
+    [
+     "ClueGrid richtet sich nicht an Kinder unter 13 Jahren (16, wo das örtliche Recht es verlangt), und wir erheben wissentlich keine Daten von ihnen. Wenn du glaubst, dass ein Kind uns Daten gegeben hat, kontaktiere uns, und wir löschen sie."
+    ]
+   ],
+   [
+    "Änderungen",
+    [
+     "Wenn wir diese Erklärung ändern, aktualisieren wir das Datum oben und informieren dich bei wichtigen Änderungen in der App."
+    ]
+   ],
+   [
+    "Kontakt",
+    [
+     "{controller}, {email}"
+    ]
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Politique de confidentialité",
+  "intro": "Cette politique explique ce que ClueGrid collecte quand vous jouez, pourquoi, et les choix dont vous disposez. ClueGrid est fourni par {controller}, responsable de vos données. Dernière mise à jour : {date}.",
+  "sections": [
+   [
+    "Ce que nous collectons",
+    [
+     "Compte : un identifiant de joueur aléatoire créé à la première ouverture de l’app. Si vous vous connectez avec Apple ou Google, nous recevons de leur part un identifiant de compte et, si vous l’autorisez, votre adresse e-mail et votre nom. Vous pouvez aussi choisir un pseudo et un avatar.",
+     "Données de jeu : les grilles que vous jouez et résolvez, vos temps, scores, pièces, séries, succès, places dans les classements et les amis que vous ajoutez avec un code ami.",
+     "Réglages : votre langue, votre fuseau horaire et vos préférences de rappel, ainsi qu’un jeton d’appareil si vous autorisez les notifications.",
+     "Achats : si vous achetez des pièces ou supprimez les pubs, l’App Store ou Google Play nous confirme l’achat. Nous ne voyons jamais vos données de carte ou bancaires.",
+     "Signalements : si vous utilisez « Signaler une erreur », la grille, la définition et le message que vous écrivez.",
+     "Données techniques : votre adresse IP et la version de l’app dans les journaux de nos serveurs, et des informations de plantage et d’utilisation qui nous aident à corriger les problèmes."
+    ]
+   ],
+   [
+    "Comment nous les utilisons",
+    [
+     "Pour faire fonctionner le jeu : sauvegarder votre progression sur tous vos appareils, afficher les classements et les amis, verser les pièces et récompenses, et envoyer les rappels que vous demandez.",
+     "Pour vérifier les achats et les vidéos avec récompense, et prévenir la triche et les abus.",
+     "Pour corriger les erreurs dans les grilles et dans l’app, et améliorer le jeu.",
+     "Nous ne vendons pas vos données personnelles."
+    ]
+   ],
+   [
+    "Services que nous utilisons",
+    [
+     "Amazon Web Services (serveurs et stockage dans l’Union européenne), Apple et Google (connexion, achats et notifications via Firebase), Google AdMob (publicités, qui peuvent utiliser l’identifiant publicitaire de votre appareil ; vous pouvez le limiter dans les réglages de votre téléphone) et OpenAI (rédaction et vérification des définitions ; le texte d’un signalement lui est envoyé, mais pas votre nom ni votre e-mail). Nous pouvons aussi utiliser des services de rapports de plantage et de statistiques qui reçoivent des données techniques pseudonymes."
+    ]
+   ],
+   [
+    "Ce que voient les autres joueurs",
+    [
+     "Votre pseudo, votre avatar, votre niveau et vos scores dans les classements, et auprès des amis que vous ajoutez."
+    ]
+   ],
+   [
+    "Combien de temps nous les conservons",
+    [
+     "Tant que votre compte existe. Quand vous supprimez votre compte dans l’app (Paramètres, Compte, Supprimer le compte), nous supprimons vos données immédiatement, sauf les éléments que la loi nous oblige à conserver, comme les justificatifs d’achat."
+    ]
+   ],
+   [
+    "Vos droits",
+    [
+     "Vous pouvez consulter, rectifier, exporter ou supprimer vos données, vous opposer à certains usages et introduire une réclamation auprès de votre autorité de protection des données (en France, la CNIL). Pour exercer ces droits, écrivez à {email}."
+    ]
+   ],
+   [
+    "Enfants",
+    [
+     "ClueGrid ne s’adresse pas aux enfants de moins de 13 ans (15 ou 16 ans là où la loi locale l’exige) et nous ne collectons pas sciemment leurs données. Si vous pensez qu’un enfant nous a transmis des données, contactez-nous et nous les supprimerons."
+    ]
+   ],
+   [
+    "Modifications",
+    [
+     "Si nous modifions cette politique, nous mettrons à jour la date ci-dessus et, pour les changements importants, nous vous en informerons dans l’app."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "{controller}, {email}"
+    ]
+   ]
+  ]
+ },
+ "ja": {
+  "title": "プライバシーポリシー",
+  "intro": "このポリシーでは、ClueGrid をプレイする際に収集する情報、その目的、およびお客様が選択できることについて説明します。ClueGrid は {controller} が提供しており、お客様のデータについて責任を負います。最終更新日：{date}。",
+  "sections": [
+   [
+    "収集する情報",
+    [
+     "アカウント：アプリを初めて開いたときに作成されるランダムなプレイヤー ID。Apple または Google でサインインした場合は、そのサービスからアカウント ID を受け取り、お客様が許可した場合はメールアドレスと名前も受け取ります。表示名の設定とアバターの選択も可能です。",
+     "ゲームデータ：プレイ・クリアしたパズル、タイム、スコア、コイン、連続記録、実績、ランキング順位、フレンドコードで追加したフレンド。",
+     "設定：言語、タイムゾーン、リマインダーの設定、および通知を許可した場合のデバイストークン。",
+     "購入：コインの購入や広告の削除を行った場合、App Store または Google Play から購入の確認を受け取ります。カード情報や銀行情報を私たちが見ることはありません。",
+     "報告：「問題を報告」を使用した場合、そのパズル、ヒント、およびお客様が書いたメッセージ。",
+     "技術データ：サーバーログに記録される IP アドレスとアプリのバージョン、および問題の修正に役立つクラッシュ情報と利用状況。"
+    ]
+   ],
+   [
+    "利用目的",
+    [
+     "ゲームの運営のため：デバイス間での進行状況の保存、ランキングとフレンドの表示、コインと報酬の付与、ご希望のリマインダーの送信。",
+     "購入とリワード広告の確認、および不正行為や悪用の防止のため。",
+     "パズルとアプリの不具合を修正し、ゲームを改善するため。",
+     "お客様の個人データを販売することはありません。"
+    ]
+   ],
+   [
+    "利用するサービス",
+    [
+     "Amazon Web Services（欧州連合内のサーバーとストレージ）、Apple と Google（サインイン、購入、Firebase を通じた通知）、Google AdMob（広告。端末の広告 ID を使用する場合があります。スマートフォンの設定で制限できます）、OpenAI（パズルのヒントの作成と確認。問題の報告の本文は送信されますが、名前やメールアドレスは送信されません）。また、仮名化された技術データを受け取るクラッシュレポートおよび分析サービスを利用する場合があります。"
+    ]
+   ],
+   [
+    "他のプレイヤーに表示される情報",
+    [
+     "ランキングおよび追加したフレンドに対して、表示名、アバター、レベル、スコアが表示されます。"
+    ]
+   ],
+   [
+    "保存期間",
+    [
+     "アカウントが存在する限り保存します。アプリでアカウントを削除すると（設定、アカウント、アカウントを削除）、法律で保存が義務付けられている購入記録などを除き、データを直ちに削除します。"
+    ]
+   ],
+   [
+    "お客様の権利",
+    [
+     "お客様は、ご自身のデータの開示、訂正、エクスポート、削除を求め、一部の利用に異議を申し立て、データ保護当局（日本では個人情報保護委員会）に苦情を申し立てることができます。これらの権利を行使するには、{email} までご連絡ください。"
+    ]
+   ],
+   [
+    "お子様について",
+    [
+     "ClueGrid は 13 歳未満（現地の法律で定められている場合は 16 歳未満）のお子様を対象としておらず、そのデータを意図的に収集することはありません。お子様がデータを提供したと思われる場合はご連絡ください。削除いたします。"
+    ]
+   ],
+   [
+    "変更",
+    [
+     "このポリシーを変更する場合は、上記の日付を更新し、重要な変更についてはアプリ内でお知らせします。"
+    ]
+   ],
+   [
+    "お問い合わせ",
+    [
+     "{controller}、{email}"
+    ]
+   ]
+  ]
+ },
+ "pt": {
+  "title": "Política de Privacidade",
+  "intro": "Esta política explica o que o ClueGrid coleta quando você joga, por quê, e as escolhas que você tem. O ClueGrid é oferecido por {controller}, responsável pelos seus dados. Última atualização: {date}.",
+  "sections": [
+   [
+    "O que coletamos",
+    [
+     "Conta: um ID de jogador aleatório criado quando você abre o app pela primeira vez. Se você entrar com a Apple ou o Google, recebemos deles um ID de conta e, se você permitir, seu e-mail e seu nome. Você também pode definir um nome de exibição e escolher um avatar.",
+     "Dados de jogo: as cruzadinhas que você joga e resolve, seus tempos, pontuações, moedas, sequências, conquistas, posições nos rankings e os amigos que você adiciona com um código de amigo.",
+     "Configurações: seu idioma, fuso horário e preferências de lembretes, e um token do dispositivo se você permitir notificações.",
+     "Compras: se você comprar moedas ou remover os anúncios, a App Store ou o Google Play nos confirma a compra. Nunca vemos os dados do seu cartão ou banco.",
+     "Relatos: se você usar “Informar um erro”, a cruzadinha, a dica e a mensagem que você escrever.",
+     "Dados técnicos: seu endereço IP e a versão do app nos registros dos nossos servidores, e informações de falhas e de uso que nos ajudam a corrigir problemas."
+    ]
+   ],
+   [
+    "Como usamos",
+    [
+     "Para fazer o jogo funcionar: salvar seu progresso entre dispositivos, mostrar rankings e amigos, pagar moedas e recompensas e enviar os lembretes que você pedir.",
+     "Para verificar compras e anúncios premiados, e evitar trapaças e abusos.",
+     "Para corrigir erros nas cruzadinhas e no app, e melhorar o jogo.",
+     "Não vendemos seus dados pessoais."
+    ]
+   ],
+   [
+    "Serviços que usamos",
+    [
+     "Amazon Web Services (servidores e armazenamento na União Europeia), Apple e Google (login, compras e notificações pelo Firebase), Google AdMob (anúncios, que podem usar o ID de publicidade do seu dispositivo; você pode limitar isso nas configurações do celular) e OpenAI (criação e verificação das dicas; o texto de um relato de erro é enviado a ela, mas não seu nome nem seu e-mail). Também podemos usar serviços de relatórios de falhas e de análise que recebem dados técnicos pseudonimizados."
+    ]
+   ],
+   [
+    "O que outros jogadores veem",
+    [
+     "Seu nome de exibição, avatar, nível e pontuações nos rankings, e para os amigos que você adicionar."
+    ]
+   ],
+   [
+    "Por quanto tempo guardamos",
+    [
+     "Enquanto sua conta existir. Quando você exclui sua conta no app (Configurações, Conta, Excluir conta), apagamos seus dados na hora, exceto registros que a lei nos obriga a manter, como os registros de compras."
+    ]
+   ],
+   [
+    "Seus direitos",
+    [
+     "Você pode acessar, corrigir, exportar ou excluir seus dados, se opor a alguns usos e reclamar à autoridade de proteção de dados (no Brasil, a ANPD). Para exercer esses direitos, escreva para {email}."
+    ]
+   ],
+   [
+    "Crianças",
+    [
+     "O ClueGrid não é voltado a crianças menores de 13 anos (16 onde a lei local exigir) e não coletamos dados delas intencionalmente. Se você acha que uma criança nos forneceu dados, entre em contato e nós os excluiremos."
+    ]
+   ],
+   [
+    "Alterações",
+    [
+     "Se mudarmos esta política, atualizaremos a data acima e, em caso de mudanças importantes, avisaremos você no app."
+    ]
+   ],
+   [
+    "Contato",
+    [
+     "{controller}, {email}"
+    ]
+   ]
+  ]
  }
 }
